@@ -1,0 +1,127 @@
+/* Éditeur pleine page : une feuille A4 au centre, fond atténué, barre d'outils collée en haut. */
+dialog.editeur {
+  width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
+  background: transparent; color: var(--texte); overflow: hidden;
+}
+dialog.editeur[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+dialog.editeur::backdrop { background: var(--voile-editeur); backdrop-filter: blur(3px); }
+
+.editeur-barre {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 6px 16px; align-items: center;
+  padding: 12px max(24px, calc((100vw - 1040px) / 2)); background: var(--surface);
+  border-bottom: 1px solid var(--bord); box-shadow: var(--ombre);
+}
+.editeur-titre { min-width: 0; }
+.editeur-titre h2 {
+  margin: 0; font-size: 18px; font-weight: 800; line-height: 1.25;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.editeur-barre .segment button { display: inline-flex; align-items: center; gap: 6px; }
+.editeur-barre .segment .icone { width: 15px; height: 15px; }
+.editeur-actions { display: flex; gap: 8px; }
+.editeur-etat {
+  grid-column: 1 / -1; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 8px;
+  font-size: 12.5px; color: var(--texte-3);
+}
+.editeur-mesure.depasse { color: var(--doute); font-weight: 650; }
+.editeur-modifie { color: var(--accent); font-weight: 650; }
+.editeur-raccourcis { margin-left: auto; }
+.editeur-erreur {
+  grid-column: 1 / -1; margin: 0; padding: 10px 14px; border-radius: var(--rayon-champ);
+  background: var(--manque-fond); color: var(--manque); font-size: 13.5px; font-weight: 600;
+}
+.editeur-reprise {
+  grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px;
+  padding: 10px 14px; border-radius: var(--rayon-champ); background: var(--accent-doux); font-size: 13.5px; font-weight: 600;
+}
+.editeur-reprise[hidden] { display: none; }
+.editeur-reprise-texte { flex: 1 1 260px; }
+
+/* La scène défile seule : la page derrière reste immobile (fenêtre modale + overscroll contenu). */
+.editeur-scene { overflow-y: auto; overscroll-behavior: contain; padding: 32px 24px 72px; }
+.editeur-page {
+  width: min(800px, 100%); min-height: calc(min(800px, 100vw - 48px) * 1.414); margin: 0 auto;
+  padding: 64px 72px; background: var(--papier-editeur); color: var(--encre); border-radius: var(--rayon-etiquette);
+  box-shadow: var(--ombre-papier);
+  font-family: var(--police-page); font-size: 16px; line-height: 1.65;
+  transition: box-shadow .2s;
+}
+.editeur-page:focus-within { box-shadow: 0 0 0 4px var(--accent-doux), var(--ombre-papier-loin); }
+/* Mode Texte : le relief coloré (dans le flux, il donne la hauteur) sous une zone de saisie au texte
+   transparent. Mêmes police, taille, interligne et coupure de ligne : chaque caractère tombe au même endroit. */
+.editeur-saisie { position: relative; min-height: 60vh; }
+.editeur-relief, .editeur-texte {
+  margin: 0; padding: 0; border: 0; font: inherit; letter-spacing: normal; tab-size: 4;
+  white-space: pre-wrap; overflow-wrap: break-word; word-break: normal;
+}
+.editeur-relief { color: var(--encre); pointer-events: none; }
+.editeur-texte {
+  position: absolute; inset: 0; width: 100%; height: 100%; outline: none; resize: none; overflow: hidden;
+  background: transparent; color: transparent; caret-color: var(--encre-curseur);
+}
+.editeur-texte::selection { background: var(--encre-selection); color: transparent; }
+.editeur-relief .r-marque, .editeur-relief .r-puce { color: var(--encre-marque); }
+.editeur-relief .r-titre { color: var(--encre-titre-relief); }
+.editeur-relief .r-t1 { color: var(--encre); text-decoration: underline 2px var(--encre-souligne); text-underline-offset: 5px; }
+.editeur-relief .r-gras { color: var(--encre-gras); background: var(--encre-gras-fond); border-radius: 2px; }
+.editeur-page [hidden] { display: none; }
+/* L'aperçu reprend la mise en forme de la feuille de la vue Documents. */
+.editeur-apercu .ligne { display: block; padding: 1px 0; }
+.editeur-apercu .l-t1 { font-family: var(--police); font-size: 26px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 4px; }
+.editeur-apercu .l-t2 {
+  font-family: var(--police); font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--encre-titre); margin-top: 16px; border-bottom: 1px solid var(--encre-filet); padding-bottom: 3px;
+}
+.editeur-apercu .l-t3 { font-family: var(--police); font-weight: 750; margin-top: 8px; }
+.editeur-apercu .l-puce { padding-left: 22px; position: relative; }
+.editeur-apercu .l-puce::before { content: "•"; position: absolute; left: 8px; color: var(--encre-puce); }
+.editeur-apercu .l-vide { height: 12px; }
+
+@media (max-width: 1024px) {
+  .editeur-page { padding: 52px 56px; }
+}
+/* Téléphone : plein écran, la feuille occupe toute la largeur, barre sur plusieurs lignes. */
+@media (max-width: 640px) {
+  .editeur-barre { grid-template-columns: minmax(0, 1fr); padding: 10px 14px; gap: 8px; }
+  .editeur-barre .segment { justify-self: stretch; display: flex; }
+  .editeur-barre .segment button { flex: 1; justify-content: center; }
+  .editeur-actions .bouton { flex: 1; justify-content: center; }
+  .editeur-raccourcis { display: none; }
+  .editeur-scene { padding: 0; }
+  .editeur-page {
+    width: 100%; min-height: 100%; padding: 22px 18px 48px; border-radius: 0; box-shadow: none; font-size: 15.5px;
+  }
+  .editeur-page:focus-within { box-shadow: none; }
+}
+
+/* Onglet Brouillon : la lettre et le CV en pages réduites, côte à côte, ouvertes en grand d'un clic. */
+.brouillon-pieces { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 4px 0 8px; }
+.brouillon-piece { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.brouillon-piece-tete { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.brouillon-piece-tete h3 { margin: 0; font-size: 14px; font-weight: 700; }
+.brouillon-piece .aide { margin: 0; font-size: 12.5px; color: var(--texte-3); }
+.brouillon-feuille {
+  position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--bord); border-radius: var(--rayon-petit);
+  background: var(--surface-2); text-align: left; cursor: zoom-in; overflow: hidden; height: 300px;
+  transition: border-color .2s, box-shadow .2s;
+}
+.brouillon-feuille:hover, .brouillon-feuille:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-doux); outline: none; }
+.brouillon-feuille .feuille {
+  max-width: none; height: 100%; margin: 0; padding: 22px 26px; border-radius: 0; box-shadow: none;
+  font-size: 12.5px; line-height: 1.5; overflow: hidden;
+}
+.brouillon-feuille .feuille .l-t1 { font-size: 19px; }
+.brouillon-feuille .feuille .l-t2 { font-size: 12px; margin-top: 10px; }
+.brouillon-feuille::after {
+  content: ""; position: absolute; inset: auto 0 0; height: 70px; pointer-events: none;
+  background: linear-gradient(to bottom, var(--papier-fondu), var(--papier) 85%);
+}
+.brouillon-vide {
+  height: 100%; display: flex; gap: 8px; align-items: center; justify-content: center; padding: 20px;
+  color: var(--texte-3); font-size: 14px; text-align: center;
+}
+.brouillon-feuille:has(.brouillon-vide)::after { display: none; }
+@media (max-width: 760px) {
+  .brouillon-pieces { grid-template-columns: minmax(0, 1fr); }
+  .brouillon-feuille { height: 240px; }
+}

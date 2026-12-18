@@ -1,0 +1,60 @@
+/* Brouillon, profil et journal d'activité. */
+.champ { display: grid; gap: 6px; margin-bottom: 16px; }
+.champ label { font-size: 13px; font-weight: 700; color: var(--texte-2); }
+.champ input, .champ textarea {
+  font: inherit; font-size: 14px; color: var(--texte); background: var(--surface); border: 1px solid var(--bord);
+  border-radius: var(--rayon-champ); padding: 11px 13px; width: 100%; transition: border-color .2s, box-shadow .2s;
+}
+.champ textarea { min-height: 300px; resize: vertical; line-height: 1.6; }
+.champ textarea.grand { min-height: 320px; font-family: var(--police-code); font-size: 13px; }
+.champ input:focus, .champ textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-doux); }
+.champ .aide { font-size: 12px; color: var(--texte-3); margin: 0; }
+.deux-champs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.rappel {
+  display: flex; gap: 12px; align-items: center; padding: 14px 16px; border-radius: var(--rayon-champ); margin: 4px 0 18px;
+  background: var(--accent-doux); color: var(--texte); font-size: 13.5px;
+}
+.rappel strong { color: var(--accent); }
+.rappel > .icone { width: 20px; height: 20px; flex: none; color: var(--accent); }
+.depose > .icone { color: var(--ok); }
+.depose { color: var(--ok); background: var(--ok-fond); }
+.depose strong { color: var(--ok); }
+.vide-brouillon { text-align: center; padding: 40px 20px; color: var(--texte-2); background: var(--surface); border: 1.5px dashed var(--bord); border-radius: var(--rayon); }
+.vide-brouillon p { margin: 6px 0; }
+
+.competences { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 18px; }
+.section-profil { background: var(--surface); border: 1px solid var(--bord); border-radius: var(--rayon); padding: 20px 22px; margin-bottom: 18px; }
+.section-profil h3 { font-size: 16px; margin-bottom: 4px; }
+.section-profil > p { margin: 0 0 14px; color: var(--texte-2); font-size: 13.5px; }
+.fichier { display: inline-flex; }
+.fichier input { display: none; }
+
+.activite { margin-top: 34px; background: var(--surface); border: 1px solid var(--bord); border-radius: var(--rayon); padding: 20px 24px; box-shadow: var(--ombre); }
+.activite-tete { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 12px; }
+.activite-tete h2 { font-size: 17px; }
+.activite-tete p { margin: 0; color: var(--texte-3); font-size: 13px; }
+.journal { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; max-height: 340px; overflow-y: auto; }
+.journal li { display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: center; padding: 8px 6px; border-radius: var(--rayon-petit); }
+.journal li:hover { background: var(--surface-2); }
+.avatar { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); border: 1px solid var(--bord); color: var(--texte-3); }
+.avatar .icone { width: 16px; height: 16px; }
+.avatar.agent { background: var(--accent-doux); border-color: transparent; color: var(--accent); }
+.avatar.humain { background: var(--ok-fond); border-color: transparent; color: var(--ok); }
+.avatar.systeme { background: color-mix(in srgb, var(--accent-2) 15%, transparent); border-color: transparent; color: var(--accent-2); }
+.journal .quoi { font-size: 13.5px; }
+.journal .qui { font-weight: 700; }
+.journal time { font-size: 12px; color: var(--texte-3); font-variant-numeric: tabular-nums; }
+
+@media (max-width: 640px) { .deux-champs { grid-template-columns: 1fr; } }
+/* Fiche de profil : provenance de chaque valeur. */
+.fiche { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+.fiche .champ:has(textarea) { grid-column: 1 / -1; }
+.champ textarea.court { min-height: 0; font-family: inherit; font-size: 14px; }
+.fiche .champ label { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.fiche-etiquettes { display: inline-flex; gap: 4px; }
+.fiche-etiquettes .badge { font-size: 11px; padding: 2px 8px; }
+.aide-inline { font-weight: 500; color: var(--texte-3); font-size: 12px; }
+.fiche-manque { margin: -4px 0 14px; font-size: 13px; color: var(--doute); }
+.fiche-hors { margin: 6px 0 0; font-size: 12.5px; color: var(--doute); display: flex; gap: 6px; align-items: flex-start; }
+.fiche-hors .icone { width: 14px; height: 14px; flex: none; margin-top: 2px; }
+@media (max-width: 640px) { .fiche { grid-template-columns: minmax(0, 1fr); } }

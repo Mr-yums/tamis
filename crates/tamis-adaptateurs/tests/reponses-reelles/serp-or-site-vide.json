@@ -1,0 +1,23 @@
+{
+ "general": {
+  "query": "développeur Python Lyon (site:fr.indeed.com/viewjob OR site:linkedin.com/jobs/view OR site:welcometothejungle.com)"
+ },
+ "input": {
+  "request_id": "hl_00000000_anonyme"
+ },
+ "organic": [],
+ "navigation": [
+  {
+   "title": "Mode IA",
+   "href": "https://www.google.com/search?q=retire"
+  },
+  {
+   "title": "Images",
+   "href": "https://www.google.com/search?q=retire"
+  },
+  {
+   "title": "Vidéos",
+   "href": "https://www.google.com/search?q=retire"
+  }
+ ]
+}

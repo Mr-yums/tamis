@@ -1,0 +1,1025 @@
+[
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-e-en-conception-instrumentale-inrae-JV_IC2864777_KO0,39_KE40,45.htm?jl=1010341675414",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-INRAE-EI_IE3211068.16,21.htm",
+    "company_name": "INRAE",
+    "company_rating": 3.9,
+    "job_title": "Ingénieur-e en conception instrumentale",
+    "job_location": "Lyon",
+    "job_overview": "69100 Lyon\n\nRetour à la liste des résultats\nPrésentation INRAE\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur toute la France. INRAE se positionne parmi les tout premiers leaders mondiaux en sciences agricoles et alimentaires, en sciences du végétal et de l’animal. Ses recherches visent à construire des solutions pour des agricultures multi-performantes, une alimentation de qualité et une gestion durable des ressources et des écosystèmes.\nEnvironnement de travail, missions et activités\nLa personne sera accueilli au sein de l’unité de recherche REVERSAAL « REduire Réutiliser Valoriser Les Ressources Des Eaux Résiduaires ». Elle mène des recherches sur les procédés de valorisation et traitement des effluents urbains, c’est-à-dire les eaux résiduaires, les rejets urbains de temps de pluie, et les boues d’épuration. Elle a pour objectif de faire progresser les connaissances et d’élaborer des préconisations pertinentes et innovantes en termes de conception, de dimensionnement, d’exploitation et d’optimisation des installations. Elle développe des méthodes et des outils innovants et transférables aux acteurs opérationnels publics et privés incluant des solutions instrumentales. Ces recherches contribuent à préfigurer la station d’épuration du futur et son intégration dans le continuum réseau-station-rivière.\nLe projet SETIER 2 est coordonné par l’unité REVERSAAL, en partenariat avec l’Agence de l’Eau Rhône Méditerranée Corse (RMC) et l’unité PROSE. Les instituts partenaires du projet se sont positionnés comme leader de l’instrumentation open-source, open-hardware et « low-tech » pour le monitoring des applications de recherches environnementales. L’objectif de ce projet est de développer l’utilisation de nouveaux capteurs et centrales d’acquisitions dites « open-source » et « low-tech » dans le cadre du suivi de la qualité des eaux, de la consommation énergétique des stations d’épuration et des émissions gazeuses.\nAprès le projet SETIER 1, qui a montré la possibilité et la pertinence d’utiliser ces outils, ce nouveau projet vise à optimiser, améliorer les centrales précédemment développées (https://reversaal.gitlab.irstea.page/setier_datalogger/) et à les déployer sur le territoire de l’Agence de l’Eau RMC. Une trentaine de centrales d’acquisition « open-source » seront à instrumenter incluant la conception, le suivi expérimental).\nUn des objectifs est d’obtenir des retours d’expérience (fiabilité, incertitudes, contraintes) sur les mesures réalisées avec ce type de capteurs appliquées à la problématique du traitement et de la valorisation des eaux résiduaires.\nOn imagine l’intérêt de telles centrales dans la gestion durable des filières de traitement des eaux, qu’elles soient intensives ou extensives. La multiplication des capteurs permet :\nD’améliorer les connaissances sur les processus impliqués dans les procédés (variabilité spatiale et temporelle des paramètres d’intérêt), caractériser leurs limites et adapter leur dépense énergétique ;\nDe proposer des capteurs et enregistreurs de suivi continus, accessible pour aider au pilotage des systèmes et ainsi accélérer la réactivité des opérateurs en cas de dysfonctionnement, avec un meilleur rapport qualité/prix ;\nPermettre à l’utilisateur de comprendre, réparer et améliorer ses équipements d’acquisition de données.\nMISSIONS:\n1) Participation à la veille technologique pour identifier les nouveaux capteurs sur le marché international, en concertation avec les membres du projet.\n2) Conception et le test de nouvelles centrales d’acquisition « open-hardware » en conditions réelles (stations d’épuration). Cela inclura la conception électronique et la programmation.\n3) mise en œuvre de nouveaux capteurs sur site industriel et de leur évaluation métrologique sous différentes conditions.\n4) coanimation, avec les membres du projet, des ateliers thématiques (journées atelier test, présentations, formations des utilisateurs).\n5) La conception du guide technique d’assemblage et d’utilisation pour les utilisateurs, au travers de la plateforme Gitlab (versioning et page statique).\n6) La rédaction de rapports d’évaluation et de synthèse.\n7) La participation à la journée de restitution du projet (montage, présentation…).\nACTIVITÉS :\nConcevoir tout ou partie d'un instrument pour répondre aux besoins du laboratoire ou d'un projet\nEffectuer les calculs de dimensionnement et de performance\nÉtablir les spécifications et les procédures\nÉlaborer les clauses techniques des cahiers des charges\nPlanifier l'intervention des spécialistes de différents domaines technologiques\nConsulter les fournisseurs pour orienter le choix des matériaux et des procédés, négocier les coûts et les délais, élaborer les demandes d'achat\nCoordonner et contrôler, jusqu'à la recette, les études, réalisations et intégrations des services et des entreprises\nGérer des moyens techniques, humains et financiers\nMettre au point la qualification de l'instrument, procéder aux essais et aux étalonnages, écrire les procédures d'utilisation\nRédiger les rapports d'études et d'essais ainsi que la documentation technique associée\nContrôler le respect des plans et du dispositif qualité des intervenants.\nFaire appliquer les règles de sécurité\nSuivre les évolutions des techniques mises en œuvre dans les instruments\nPrésenter, diffuser et valoriser les développements, les technologies et les innovations du laboratoire\nFormations et compétences recherchées\nLicence/Master (Bac+3/5)\nMétrologie-Instrumentation-Électronique\nConnaissances dans le domaine de l’assainissement\nmise en œuvre de capteurs sur bancs d’essais\nProgrammation ( C++ et Python)\nInstrumentation low-tech\nGitLab\nCompétences comportementales :\nTravail en équipe\nSens critique\nVotre qualité de vie à INRAE\nEn rejoignant INRAE, vous bénéficiez (selon le type de contrat et sa durée) :\njusqu'à 30 jours de congés + 15 RTT par an (pour un temps plein)\nde dispositifs de développement des compétences : formation, conseil en orientation professionnelle ;\nde la prise en charge à 50 % de votre cotisation à la complémentaire santé collective ;\nd'un soutien à la parentalité : CESU garde d'enfants, prestations pour les loisirs ;\nd'un accompagnement social : conseil et écoute, aides et prêts sociaux ;\nde prestations vacances et loisirs : chèque-vacances, hébergements à tarif préférentiel ;\nd'activités sportives et culturelles ;\nd'une restauration collective.",
+    "company_headquarters": "Paris, France",
+    "company_founded_year": "2020",
+    "company_industry": "Organismes d’État",
+    "company_revenue": "Ne sait pas / non applicable",
+    "company_size": "Plus de 10 000 employés",
+    "company_type": "Gouvernement",
+    "company_sector": "Gouvernement et administration publique",
+    "company_website": "https://www.inrae.fr/",
+    "percentage_that_recommend_company_to_a friend": 0.86,
+    "percentage_that_approve_of_ceo": 0.76,
+    "company_ceo": "Philippe Mauguin",
+    "company_career_opportunities_rating": 3.3,
+    "company_comp_and_benefits_rating": 2.8,
+    "company_culture_and_values_rating": 4,
+    "company_senior_management_rating": 3.6,
+    "company_work/life_balance_rating": 4.1,
+    "reviews_by_same_job_cons": [
+      "loin, lieu de travail assez moche, mauvaise communication dans l'équipe, relations humaines peu authentiques",
+      "Le management."
+    ],
+    "company_benefits_rating": 3.5,
+    "employee_benefit_reviews": [
+      "Lunch with 3 pieces for 2.73 Euros",
+      "30 jours de congés annuels + 15 jours de RTT si 38h40 par semaine",
+      "Beaucoup de congés, possède une restauration "
+    ],
+    "job_posting_id": "1010341675414",
+    "company_id": "3211068",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f73ae49af5d16c5a2a0dead&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_d4e1846b&cb=1797166182064&jobListingId=1010341675414&jrtk=5-yul1-3-1k9nn7bj7293cl00",
+    "pay_range_Employer_est": "2244.75 - 2244.75",
+    "pay_median_employer": 2244.75,
+    "pay_range_currency": "EUR",
+    "pay_type": "MONTHLY",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:49:44.828Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-e-en-conception-instrumentale-inrae-JV_IC2864777_KO0,39_KE40,45.htm?jl=1010341675414",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-firmware-zephyr-rtos-fh-elsys-design-JV_IC2864096_KO0,33_KE34,46.htm?jl=1010337653251",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-ELSYS-Design-EI_IE219928.16,28.htm",
+    "company_name": "Elsys Design",
+    "company_rating": 3.9,
+    "job_title": "Ingénieur Firmware / Zephyr RTOS - F/H",
+    "job_location": "Villeurbanne",
+    "job_overview": "ELSYS Design Lyon renforce son pôle logiciel embarqué et recherche plusieurs ingénieurs confirmés pour concevoir et intégrer des solutions logicielles sur microcontrôleurs sous Zephyr RTOS, ainsi que sur plateformes embarquées associées.\n\nVous interviendrez sur des projets techniques exigeants dans l'industrie, les transports, les télécoms ou le médical, pour des grands comptes industriels et acteurs technologiques majeurs de la région lyonnaise.\n\nVos missions\n\nDéveloppement embarqué C/C++ sous Zephyr RTOS : drivers, middleware, services bas-niveau sur microcontrôleurs\n\nIntégration plateforme Zephyr : bring-up carte, configuration devicetree, Kconfig, gestion des overlays, cross-compilation, optimisation boot/perf/consommation\n\nArchitecture Zephyr : structuration des applications, gestion des threads, synchronisation, drivers custom, intégration de sous-systèmes (Bluetooth LE, réseau, stockage, etc.)\n\nBuild system : maîtrise de West, gestion des modules et manifests, création/maintenance de BSP et de configurations de board\n\nScripts Python : outils de test, automatisation, QA, validation logicielle\n\nCI & gestion de versions : Git (ou SVN), workflows, revues de code, documentation\n\nTests & validation sur cible : debug (JTAG/SWD, tracing Zephyr), mesures, qualification fonctionnelle, support firmware\n\nL'agence de rattachement de cette offre se situe à Lyon. Profil Recherché\n\nProfil recherché\n\nIngénieur Bac+5 (ou équivalent) en embarqué / électronique / informatique industrielle\n\nExpérience significative en C/C++ bas-niveau sur microcontrôleur, idéalement avec Zephyr RTOS (ou autre RTOS temps réel : FreeRTOS, ThreadX, etc.)\n\nIntérêt pour l'écosystème Zephyr : West, devicetree, Kconfig, drivers, gestion de threads/IPC, bootloaders (MCUboot)\n\nPratique de Python pour les tests/automatisation, ainsi que de Git/SVN\n\nCuriosité, polyvalence, envie de comprendre le système complet (HW ↔ SW)\n\nNotre processus de recrutement\n\nÉchange téléphonique (~15 min)\n\nEntretien manager (~45 min)\n\nEntretien technique avec un référent firmware / Zephyr (~1h)\n\nEntretien final : organisation, ambitions, vision long terme\nAvantages Salariaux\n\n10 jours de RTT par an\n\nAllocation repas ou Titre restaurant presque intégralement pris en charge\n\nMutuelle Santé Famille\n\nCompte Epargne Temps\n\nParticipation et Intéressement\n\nPrime de cooptation de 1000 ou 1500 €\n\nPrime de vacances\n\nPrime Transport de 200 € net par an et 50 € brut mensuel.\nQui sommes-nous\n\nELSYS Design est une société d’ingénierie spécialisée dans la conception de systèmes électroniques embarqués.\n\nNous accompagnons nos clients issus de secteurs variés (énergie, semiconducteur, défense, spatial, transport, etc.) dans 4 domaines principaux : la microélectronique ( FPGA , ASIC , SoC ), la carte , le logiciel embarqué et l’ ingénierie système .\n\nChez ELSYS Design, nous sommes tous ingénieurs , votre manager sera donc lui aussi issu de la technique. Il veillera à vous proposer des projets pertinents qui vous permettront de vous constituer une expérience riche, bâtie sur un socle de compétences recherchées .\n\nVous aimez relever des défis techniques ? Vous avez envie d’évoluer dans une ambiance humaine, bienveillante et responsabilisante ? D’intégrer une structure familiale, présentant les avantages d’un grand groupe ?\n\nAlors, n’hésitez plus : postulez et rencontrons-nous !",
+    "company_headquarters": "Paris, France",
+    "company_founded_year": "2000",
+    "company_industry": "Recherche et développement",
+    "company_revenue": "Entre 25 et 100 millions de dollars US",
+    "company_size": "De 501 à 1 000 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Management et conseil aux entreprises",
+    "company_website": "https://www.elsys-design.com/",
+    "percentage_that_recommend_company_to_a friend": 0.77,
+    "percentage_that_approve_of_ceo": 0.85,
+    "company_ceo": "Radomir Jovanovic",
+    "company_career_opportunities_rating": 3.8,
+    "company_comp_and_benefits_rating": 3.3,
+    "company_culture_and_values_rating": 4.1,
+    "company_senior_management_rating": 3.8,
+    "company_work/life_balance_rating": 4.3,
+    "reviews_by_same_job_cons": [
+      "Management catastrophique, il vous jette dans la mer et ne vous cherche plus",
+      "Il peut être difficile de conserver un sentiment d'appartenance à l'entreprise si la mission demande une présence prolongée chez le client"
+    ],
+    "company_benefits_rating": 3.5,
+    "employee_benefit_reviews": [
+      "Avantages classiques, Tickets resto pris en charges à 100%.\nIntéressement et participation variant d'une année à l'autre",
+      "70% remboursement de Navigo. \nTitre restaurants sont versés directement au compte bancaire si on est en mission chez client.",
+      "Le CSE est top on peut prendre beaucoup de choses utiles avec"
+    ],
+    "job_posting_id": "1010337653251",
+    "company_id": "219928",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f73bdbe94db868c17898511&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_a336722e&cb=1797166186023&jobListingId=1010337653251&jrtk=5-yul1-3-1k9nn7ff5295ll00",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:49:49.796Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-firmware-zephyr-rtos-fh-elsys-design-JV_IC2864096_KO0,33_KE34,46.htm?jl=1010337653251",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/d%C3%A9veloppeur-informatique-fh-dra-technologies-JV_IC4339169_KO0,27_KE28,44.htm?jl=1009878989803",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-DRA-Technologies-EI_IE6401839.16,32.htm",
+    "company_name": "D.R.A Technologies",
+    "company_rating": 4,
+    "job_title": "Développeur Informatique (F/H)",
+    "job_location": "Meyzieu",
+    "job_overview": "Informatique industrielle CDI Meyzieu (69)\nPour accompagner notre croissance nous recrutons des Développeurs débutants ou confirmés (F/H) qui évolueront au sein d’une équipe expérimentée en informatique industrielle.\nVous serez donc accompagné et développerez très vite vos compétences en travaillant sur des projets innovants dans le secteur de l’industrie de pointe\nVotre profil :\nIngénieur ou Bac+5 en informatique, programmation, automatisme, robotique…\nVous souhaitez monter en compétences en étant accompagné par un leader technique expérimenté.\nVous connaissez ou maitrisez des outils ou environnements techniques tels que Python, C, C#, C++, .net, SQL , Qt…\nVous avez un tempérament curieux, aimer apprendre et résoudre des problèmes\nDe nature enthousiaste, vous avez un bon esprit d’équipe, vous êtes force de proposition, et savez faire preuve d’autonomie.\nCette opportunité vous correspond? Postulez dès maintenant !\nPourquoi rejoindre D.R.A Technologies?\nCar nous sommes une PME composée d’une quarantaine de collaborateurs (H-F) fondée sur des valeurs familiales fortes.\nEn tant qu’experts multi-secteur en développement de systèmes automatisés et en informatique industrielle, nous accompagnons au quotidien nos clients pour leurs projets en France et à l’étranger.\nGrâce à notre savoir-faire reconnu depuis des années, nous pouvons également étendre notre champ d’action pour répondre au mieux aux besoins de nos partenaires entreprises et aux attentes de nos collaborateurs.\nLa grande variété de missions donnent la possibilité à nos collaborateurs de se challenger, de progresser pour monter rapidement en compétences.\nGrandissons ensemble !",
+    "company_headquarters": "Meyzieu, France",
+    "company_revenue": "Ne sait pas / non applicable",
+    "company_size": "De 1 à 50 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_website": "https://www.dra-technologies.fr/",
+    "percentage_that_recommend_company_to_a friend": 0.74,
+    "company_career_opportunities_rating": 3.8,
+    "company_comp_and_benefits_rating": 3.2,
+    "company_culture_and_values_rating": 3.7,
+    "company_senior_management_rating": 4,
+    "company_work/life_balance_rating": 4.5,
+    "company_benefits_rating": 0,
+    "job_posting_id": "1009878989803",
+    "company_id": "6401839",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f73ccd8a4a4cd06fb947bf0&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_9fee009b&cb=1797166189886&jobListingId=1009878989803&jrtk=5-yul1-3-1k9nn7j7k295hl00",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:49:53.205Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/d%C3%A9veloppeur-informatique-fh-dra-technologies-JV_IC4339169_KO0,27_KE28,44.htm?jl=1009878989803",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-en-automatisme-hf-dra-technologies-JV_IC4339169_KO0,27_KE28,44.htm?jl=1009878989808",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-DRA-Technologies-EI_IE6401839.16,32.htm",
+    "company_name": "D.R.A Technologies",
+    "company_rating": 4,
+    "job_title": "Ingénieur en automatisme H/F",
+    "job_location": "Meyzieu",
+    "job_overview": "Automatisme CDI Meyzieu (69)\nPour appuyer le développement de notre activité sur la région Rhône-Alpes, nous recherchons un Ingénieur en automatisme (H-F).\nVous prendrez en charge des projets d’automatisme, de l’étude à la réalisation de supervision de lignes de production, vos principales missions seront :\nLa programmation d’automates (Siemens, Schneider, Rockwell…)\nLa programmation des IHM\nL’analyse des programmes\nL’identification des paramètres pouvant évoluer\nProposition de solutions correctrices et mise en œuvre des solutions retenues\nLa réalisation des tests\nLa rédaction de documents, supports techniques\nLa formation et l’assistance aux opérateurs\nLa Mise en service\nLe poste est proposé en CDI, à temps plein et est ouvert au télétravail si les partenaires entreprises et les missions le permettent.\nVotre profil?\nDe formation Bac+3 à +5 dans le domaine de l’automatisme, de la mécatronique, de l’électrotechnique, ou de l’informatique\nUne expérience dans le domaine industriel, la connaissance de process pour un ou plusieurs secteurs d’activité (agroalimentaire, énergie, pharmaceutique,…) sont des plus.\nVous connaissez, maîtriser une ou plusieurs technologies, à savoir : C, C++, C#, WPF, .Net, Visual Studio, LabView, Python…\nVous êtes reconnu pour votre organisation, votre rigueur et votre autonomie. Doté d’un très bon sens du contact, vous êtes force de proposition, savez faire preuve de pédagogie et avez un bon esprit d’équipe.\nVotre savoir-être fera toute la différence!\nCe que nous sommes :\nFondée sur de solides valeurs familiales, et forte des collaborateurs qui la compose, D.R.A Technologies est une PME experte en développement de systèmes automatisés et en informatique industrielle.\nNous accompagnons au quotidien nos clients issus de secteurs d’activités variés pour leurs projets en France et à l’étranger grâce à notre savoir-faire reconnu depuis des années.\nSociété à taille humaine basée à Meyzieu (69), D.R.A. Technologies intervient sur toutes les phases de projets industriels. Chaque projet sert de tremplin pour compléter, approfondir et perfectionner les savoir-faire et les softs skills de chacun.\nCe que nous proposons :\nUn accompagnement personnalisé et un management de proximité afin de vous permettre d’évoluer et de vous épanouir dans votre travail.\nUne ambiance de travail conviviale avec des afterworks et événements organisés régulièrement !\nDe nombreux avantages : tickets restaurant, 12 RTT, prime vacances, mutuelle avantageuse, PC développement.\nVous cherchez un emploi stimulant qui développera vos compétences, au sein d’une équipe à l’écoute de vos envies?\nTransmettez-nous votre CV et faites partie de l’aventure D.R.A Technologies !",
+    "company_headquarters": "Meyzieu, France",
+    "company_revenue": "Ne sait pas / non applicable",
+    "company_size": "De 1 à 50 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_website": "https://www.dra-technologies.fr/",
+    "percentage_that_recommend_company_to_a friend": 0.74,
+    "company_career_opportunities_rating": 3.8,
+    "company_comp_and_benefits_rating": 3.2,
+    "company_culture_and_values_rating": 3.7,
+    "company_senior_management_rating": 4,
+    "company_work/life_balance_rating": 4.5,
+    "company_benefits_rating": 0,
+    "job_posting_id": "1009878989808",
+    "company_id": "6401839",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f73d8429f7a2dba0bcd01ac&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_abc8367e&cb=1797166192809&jobListingId=1009878989808&jrtk=5-yul1-3-1k9nn7m3b295ni01",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:01.412Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-en-automatisme-hf-dra-technologies-JV_IC4339169_KO0,27_KE28,44.htm?jl=1009878989808",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-rd-%C3%A9lectronique-haute-tension-hf-elecsyor-JV_IC2864096_KO0,42_KE43,51.htm?jl=1010329537986",
+    "company_name": "ELECSYOR",
+    "company_rating": 0,
+    "job_title": "Ingénieur R&D électronique haute tension H/F",
+    "job_location": "Villeurbanne",
+    "job_overview": "L’entrepriseElecsyor est une jeune entreprise deeptech issue de travaux de recherche menés à l’EPFL-LMTS, implantée sur la plateforme Axel’One à la Doua (Lyon, France).La société développe une nouvelle génération de moteurs électrostatiques fibrillaires destinés à la robotique souple, médicale et textile. Ces moteurs reproduisent le fonctionnement d’un muscle artificiel : ils sont flexibles, silencieux, légers et intégrables dans des structures textiles (https://www.elecsyor.com/).Contexte du posteVous êtes intéressés par résoudre des problèmes complexes dans un projet ambitieux à fort impact ? Nous cherchons des personnes passionnées et exigeantes, prêtes à intégrer une petite équipe pluridisciplinaire chargée de pousser l’innovation d’une technologie de pointe, et à accompagner la start-up dans sa croissance en montant progressivement en responsabilités.Dans le cadre de la montée en maturité de la technologie et de la réalisations de démonstrateurs, nous souhaitons développer de nouvelles cartes électroniques haute tension/faible courant (jusqu’à 5 kV, 50 W) pour alimenter des moteurs fibrillaires électrostatiques. L’objectif est d’étudier la méthode d’alimentation des moteurs (forme du signal, branchements séries/parallèles, fréquence, tension…) afin d’optimiser la performance et la consommation des moteurs, puis d’intégrer ces solutions dans des démonstrateurs et des produits.Le projet s’inscrit dans une démarche de recherche appliquée et d’industrialisation précoce, en lien direct avec les besoins expérimentaux de la start-up.Missions principalesConcevoir des cartes électroniques haute tension (conception logiciel, choix des composants, programmation firmware, réalisation et tests de validation).Etudier l’influence du signal d’alimentation des moteurs sur leur performance et leur consommation.Intégrer l’électronique haute tension dans des bancs d'essais et des systèmes robotiques (sécurité, fiabilité et miniaturisation).Programmer des interfaces utilisateurs pour piloter l’électronique haute tension.Aider dans la conception/utilisation de cartes électroniques classiques basse tension pour le pilotage de bancs d’essais et bancs de fabrication.Participer à la caractérisation électromécanique des moteurs fibrillaires (mesures de déplacement, force, vitesse, consommation).Prendre en charge la sécurité haute tension au laboratoire : définition et mise à jour des procédures, sécurisation des bancs d'essai et sensibilisation des équipes aux risques électriques.Rédaction de rapports techniques.Profil recherché Diplôme d’ingénieur/master (Bac+5) ou doctorat (Bac+8) en électronique, électronique de puissance, génie électrique, mécatronique ou équivalent, avec au moins une expérience précédente en électronique haute tension.Compétences techniques attendues :Logiciel de conception de circuits imprimés (exemple : Kicad).Montage de cartes électroniques.Compétences expérimentales (instrumentation et mesures électroniques, bases en mécanique).Programmation C/C++/Python (microcontrôleurs, interfaces utilisateurs, acquisition et analyse de données).Connaissances en électronique de puissance. Connaissances en électrostatiques appréciées et valorisées.Qualités personnelles :Autonomie, rigueur, curiosité scientifique et sens pratique.Intérêt marqué pour la recherche appliquée, la robotique souple et l’innovation deeptech.Goût pour le travail en environnement start-up, où la polyvalence et la prise d’initiative est valorisée.Environnement de travailVous travaillerez majoritairement dans les locaux expérimentaux d’Axel’One à Villeurbanne, au sein de l’équipe R&D, avec possibilité de télétravail. Vous aurez la liberté d'organiser votre travail comme vous le souhaitez, de proposer de nouvelles approches et de prendre des initiatives. Nous valorisons surtout l’esprit d’équipe, la confiance et l’entraide. Vous pourriez aussi être amené à travailler en collaboration avec des partenaires industriels ou académiques, et à participer à des salons.CandidatureEnvoyer un CV et une courte lettre de motivation à :recrutement@example.comRémunération : 30 000,00€ à 42 000,00€ par anAvantages :FlextimeTravail à domicile occasionnelLieu du poste : En présentiel",
+    "job_posting_id": "1010329537986",
+    "pay_range_Employer_est": "30000 - 42000",
+    "pay_median_employer": 36000,
+    "pay_range_currency": "EUR",
+    "pay_type": "ANNUAL",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:01.971Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-rd-%C3%A9lectronique-haute-tension-hf-elecsyor-JV_IC2864096_KO0,42_KE43,51.htm?jl=1010329537986",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-agression-source-froide-hf-assystem-JV_IC2864777_KO0,36_KE37,45.htm?jl=1009263486585",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-Assystem-EI_IE18048.16,24.htm",
+    "company_name": "Assystem",
+    "company_rating": 3.5,
+    "job_title": "Ingénieur Agression Source Froide H/F",
+    "job_location": "Lyon",
+    "job_overview": "Nucléaire\nCDI / Ingénierie / Technique\nLyon\nFrance\n28/11/26\nSur site\n35 000 - 44 000 €/an\nA propos d’Assystem\nRépondre aux défis de la transition énergétique et renforcer notre souveraineté sont des priorités du XXIᵉ siècle. Au cœur de ces enjeux, Assystem accompagne ses clients dans la réalisation de leurs projets les plus stratégiques. Et pour y parvenir, nos 8 000 Switchers mobilisent leur expertise en ingénierie, management de projet et digital.\n\n\nPrésents dans 13 pays (Europe, Moyen-Orient, Asie centrale, Amérique du Nord), nous contribuons au développement de nouvelles capacités de production d’électricité nucléaire, au maintien en conditions opérationnelles des installations existantes, ainsi qu’à la conception et à la réalisation d’infrastructures critiques, notamment dans le secteur de la défense.\n\nDescription du Poste\nVotre future équipe\nSous la responsabilité d’Eugénie, Pilote Technique, vous rejoignez l’équipe Fonctionnement & Process sur des projets du nouveau nucléaire. Vous évoluez au sein d’une équipe pluridisciplinaire réunissant des experts HVAC, systèmes et fluides, en interface avec de nombreux métiers.\nVos missions\nEn tant qu’Ingénieur(e) Agressions Source Froide Expérimenté(e), vous êtes chargé(e) de l’analyse du retour d’expérience du parc nucléaire en exploitation et l’évaluation des impacts des agressions climatiques sur les installations.\nFort(e) d’une solide expérience dans le domaine des agressions externes et disposant d’une bonne connaissance du fonctionnement des réacteurs nucléaires, vous contribuez à l’amélioration de la sûreté et de la résilience des installations face aux enjeux liés au changement climatique (canicules, baisse des niveaux d’eau, montée du niveau des océans, événements météorologiques extrêmes, etc.).\nÀ ce titre, pour les réacteurs en exploitation comme pour les projets du nouveau nucléaire, vous êtes amené(e) à :\nAnalyser le retour d’expérience (REX) des événements climatiques et leurs conséquences sur les installations ;\nÉvaluer les impacts du changement climatique sur les systèmes de refroidissement et la Source Froide ;\nProposer et piloter des améliorations de conception ou d’exploitation afin de renforcer la prise en compte des agressions externes ;\nExploiter, analyser et interpréter les données climatiques nécessaires aux études ;\nRéaliser une veille technique et réglementaire internationale relative aux agressions externes et à leurs évolutions ;\nContribuer aux études de sûreté et aux orientations stratégiques visant à garantir la performance et la pérennité des installations nucléaires.\nPourquoi nous rejoindre ?\nContribuez à des projets stratégiques au service de la transition et de la souveraineté énergétique, deux enjeux majeurs pour l’avenir de la France et de l’Europe.\nDéveloppez vos compétences grâce à un dispositif de formation ambitieux : 5 000\n\ncollaborateurs formés et plus de 100 000 heures dispensées chaque année.\nBénéficiez d’un accord télétravail flexible (jusqu’à 2 jours par semaine pour les postes éligibles) et d’actions concrètes en faveur de votre équilibre vie pro / vie perso.\nProfil\nVos atouts et les prérequis pour réussir :\nVous êtes diplômé(e) d’une formation Bac+5 en mécanique des fluides, énergétique ou dans un domaine connexe ;\nVous justifiez d’une expérience significative de 3 ans minimum sur des projets nucléaires et/ou industriels complexes ;\nVous maîtrisez le fonctionnement des réacteurs REP, EPR, SMR ou de 4ᵉ génération ;\nVous disposez d’une bonne compréhension des transitoires de fonctionnement et des stratégies d’exploitation associées ;\nVous faites preuve d’un réel intérêt pour le traitement de données, les outils de programmation tels que Python ou VBA, ainsi que pour la recherche et l’analyse documentaire.\nNous nous engageons au respect de l’égalité de traitement entre les candidats, et cultivons toutes les formes de diversité. Chez Assystem, seules les compétences comptent ! Si vous souhaitez porter à la connaissance d’Assystem une quelconque situation ou des besoins spécifiques, n’hésitez pas : vous serez accompagné(e) !",
+    "company_headquarters": "Paris, France",
+    "company_founded_year": "1966",
+    "company_industry": "Architecture et ingénierie",
+    "company_revenue": "Entre 500 millions et 1 milliard $ (USD)",
+    "company_size": "De 5 001 à 10 000 employés",
+    "company_type": "Entreprise cotée en bourse",
+    "company_sector": "Services de construction, réparation et maintenance",
+    "company_website": "https://www.assystem.com/",
+    "percentage_that_recommend_company_to_a friend": 0.69,
+    "percentage_that_approve_of_ceo": 0.74,
+    "company_ceo": "Dominique Louis",
+    "company_career_opportunities_rating": 3.6,
+    "company_comp_and_benefits_rating": 3.1,
+    "company_culture_and_values_rating": 3.6,
+    "company_senior_management_rating": 3.3,
+    "company_work/life_balance_rating": 3.9,
+    "reviews_by_same_job_pros": [
+      "Beaucoup d'autonomie est accordée par le management."
+    ],
+    "reviews_by_same_job_cons": [
+      "Management déplorable",
+      "manque de communication",
+      "Mission pour débutant ne convient pas au exprimente",
+      "Aucune promotion, augmentation de salaire à presque zéro"
+    ],
+    "company_benefits_rating": 3.1,
+    "employee_benefit_reviews": [
+      "Bon CSE (voyage, carte cadeau, etc.)",
+      "mutuelle, plan épargne, tickets restaurants, chèques vacances",
+      "Intéressement et participation plutôt intéressants"
+    ],
+    "job_posting_id": "1009263486585",
+    "company_id": "18048",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f7405ea809523e7af24cad1&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_08c02f9e&cb=1797166204487&jobListingId=1009263486585&jrtk=5-yul1-3-1k9nn81g424skm00",
+    "pay_range_Employer_est": "44000 - 44000",
+    "pay_median_employer": 44000,
+    "pay_range_currency": "EUR",
+    "pay_type": "ANNUAL",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:08.923Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-agression-source-froide-hf-assystem-JV_IC2864777_KO0,36_KE37,45.htm?jl=1009263486585",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-calcul-confirm%C3%A9-hf-parlym-group-JV_IC2864777_KO0,28_KE29,41.htm?jl=1010350487596",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-PARLYM-Group-EI_IE1533957.16,28.htm",
+    "company_name": "PARLYM",
+    "company_rating": 3.6,
+    "job_title": "Ingénieur Calcul Confirmé H/F",
+    "job_location": "Lyon",
+    "job_overview": "A propos\nQUI SOMMES NOUS ?\nLe Groupe PARLYM est un acteur majeur de l'ingénierie, qui développe son expertise depuis plus de 50 ans. Avec une croissance constante, nous sommes fiers aujourd'hui de compter plus de 1 200 collaborateurs à travers le monde, qui déploient leurs compétences sur des projets clefs en main au sein de secteurs stratégiques : Nucléaire, Transition énergétique, Industrie, Oil & Gas, Défense & Pharmacie et Energies Renouvelables.\n\nPOURQUOI NOUS REJOINDRE ?\nC'est intégrer une culture d'entreprise visant la performance,\nC'est évoluer au sein d'un environnement multiculturel,\nC'est participer au développement du Groupe au sein d'équipes jeunes et dynamiques,\nC'est être acteur et avoir un réel impact sur des enjeux énergétiques et industriels de demain,\nC'est concevoir et réaliser des projets d'envergures à forte valeur ajoutée,\nC'est aussi ouvrir des possibilités d'évolution professionnelle sans limite géographique.\n\nParlym recherche son incroyable talent !\nLe poste\nPARLYM réalise depuis 20 ans des calculs mécaniques : thermomécaniques, fatigue, vibratoires ou des calculs en installations générales : flexibilité, supportage, charpentes métalliques dans le secteur du nucléaire.\n\nRattaché(e) à notre agence Lyonnaise, vous intervenez en tant qu'Ingénieur Calcul Confirmé (H/F) et simulation numérique au sein de notre Bureau d'Etudes de 20 Ingénieurs calcul.\nNous sommes à la recherche de nos futurs talents dans le nucléaire pour contribuer à façonner un avenir énergétique sûr et durable.\nSi vous êtes prêts à relever le défi, venez explorez de nouveaux horizons en tant qu'Ingénieur Calcul Confirmé H/F.\nVoici les responsabilités qui vous seront confiées :\n\nRéalisation de calcul de tuyauterie à l'aide des logiciels PIPESTRESS ou CAESAR,\n\n\nRéalisation de calcul par Elements Finis de structures métalliques et de équipements mécaniques à l'aide des logiciels ANSYS (WB/APDL), ROBOT STRUCTURAL ANALYSIS, BEAMSTRESS, ABAQUS, FEMAP, … ,\n\n\nRéalisation de relevés sur sites nucléaires sur le territoire national,\n\n\nRédaction de livrables (rapports d'enquête, note de calcul, etc),Réalisation de calculs selon les règles de la RDM,Dès votre prise de poste, vous serez formé à nos métiers, nos méthodes, nos outils ainsi qu'aux réglementations en vigueur dans nos secteurs d'activités : RCC-M, Eurocodes, EN13480, EN13445, CODAP, ASME, …\n\nVous pourrez être amené.e à réaliser les activités suivantes :\n\nAccompagner nos jeunes ingénieurs calcul,Vérifier des calculs mécaniques.\n\nVous pourriez évoluer au sein de nos métiers études et calcul vers des responsabilités sur des projets diversifiés, vers l'expertise ou rejoindre les métiers de management de projet.\nProfil recherché\nLe profil idéal ?\n\nVous avez une formation Bac + 5 Ingénieur.e mécanique ou équivalent universitaire ou généraliste avec option mécanique,Vous avez une première expérience réussie de 4 ans minimum en calculs de structures,Vous maîtrisez un ou des logiciels de calculs par éléments finis type ANSYS, LS-DYNA ou équivalent,La maitrise de logiciel tel que PipeStress et le language Python est un plus,Vous avez des compétences en conception mécanique et des connaissances d'un ou de plusieurs codes de dimensionnement de type RCCM/RCCM-R, EUROCODES ou CODAP qui sont requises pour le poste,Vous êtes doté.e d'un esprit d'analyse et d'une bonne capacité de synthèse,Vous avez la capacité de gérer des multiples interfaces,Vous disposez de bonnes aptitudes au travail en équipe,Vous faites preuve de rigueur et d'autonomie.\n\n\n\n\nPARLYM, best place to work !\n\nUne entreprise encourageant la prise d'initiative et la créativité,Des opportunités de travailler sur des projets variés et stimulants,L'une des meilleures expertises techniques sur le marché,Toujours en perpétuelle évolution grâce à la formation de ses collaborateurs.\n\nHappy at work !\n\nDes congés supplémentaires !! 12 jours de RTT,Des séances de sports possibles,Des moments de convivialité tout au long de l'année (repas d'équipes, évènements internes, afterwork),Primes de cooptation et primes de vacances,Un remboursement à 50% d'un abonnement de transport en commun,CSE (Avantages, Réductions, Chèques, Cadeaux).\n\n\n\n\nEnvie d'en savoir plus ?\n\nVous vous engagerez à respecter la réglementation en vigueur et de l'ensemble du référentiel documentaire de l'entreprise.\nVous garantirez à tout instant la sécurité, la protection de la santé, l'hygiène, l'environnement des hommes et des installations. Et veillerez au respect des objectifs QSSE du Groupe.\nAvantages\nPARLYM, best place to work !\nUne entreprise encourageant la prise d'initiative et la créativitéDes opportunités de travailler sur des projets variés et stimulantsL'une des meilleures expertises techniques sur le marchéToujours en perpétuelle évolution grâce à la formation de ses collaborateurs\nHappy at work !\nDes congés supplémentaires !! 12 jours de RTT,Des séances de sports possibles,Des moments de convivialité tout au long de l'année (repas d'équipes, évènements internes, afterwork, etc).Primes de cooptation et primes de vacances,Un remboursement à 50% d'un abonnement de transport en commun,CSE (Avantages, Réductions, Chèques, Cadeaux)\nEnvie d'en savoir plus ?\nVous vous engagerez à respecter la réglementation en vigueur et de l'ensemble du référentiel documentaire de l'entreprise.\nVous garantirez à tout instant la sécurité, la protection de la santé, l'hygiène, l'environnement des hommes et des installations. Et veillerez au respect des objectifs QSSE du Groupe",
+    "company_headquarters": "Marseille, France",
+    "company_founded_year": "1973",
+    "company_industry": "Énergie et infrastructures",
+    "company_revenue": "Entre 100 et 500 millions de dollars US",
+    "company_size": "De 1 001 à 5 000 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Énergie et exploitation des ressources naturelles",
+    "company_website": "https://www.parlym.com/",
+    "percentage_that_recommend_company_to_a friend": 0.78,
+    "percentage_that_approve_of_ceo": 0.8,
+    "company_career_opportunities_rating": 3.6,
+    "company_comp_and_benefits_rating": 3.2,
+    "company_culture_and_values_rating": 3.5,
+    "company_senior_management_rating": 3.4,
+    "company_work/life_balance_rating": 3.2,
+    "reviews_by_same_job_cons": [
+      "Management bancal, défauts de missions"
+    ],
+    "company_benefits_rating": 4,
+    "employee_benefit_reviews": [
+      "le meilleur en tant que stagiaire était les tiquets restaurant et le remboursement partiel du titre de transport\n",
+      "Mutuelle correcte et titre restaurant 10€",
+      "Avantage Standard pour une société de plus de 1000 employés."
+    ],
+    "job_posting_id": "1010350487596",
+    "company_id": "1533957",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:09.591Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-calcul-confirm%C3%A9-hf-parlym-group-JV_IC2864777_KO0,28_KE29,41.htm?jl=1010350487596",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-validation-qa-mobile-fh-visiativ-JV_IC2864777_KO0,33_KE34,42.htm?jl=1010156933174",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-Visiativ-EI_IE1126828.16,24.htm",
+    "company_name": "ABGi",
+    "company_rating": 3.6,
+    "job_title": "Ingénieur Validation QA MOBILE F/H",
+    "job_location": "Lyon",
+    "job_overview": "ABGI Technology recrute pour son client, une entreprise familiale leader du marché du contrôle d’accès aux résidences, portant un intérêt particulier au Made In France avec sa production entièrement internalisée, leur futur Ingénieur QA F/H en CDI, basé dans le sud Est Parisien\nVOS MISSIONS\nDans le cadre du développement de la force du plateau R&D, notre client recherche un(e) ingénieur(e) QA passionné(e) pour rejoindre notre équipe technique en charge du test et de la validation technique et fonctionnelle de nos produits et de nos infrastructures web et réseaux.\nVous serez notamment chargé(e) de :\nAnalyser les spécifications techniques produit et plateforme\nParticiper à la définition des stratégies de test : Rédaction et Execution des plans de test.\nTests Fonctionnels / Tests de Non-Régression\nTests sur Application Mobile cross plateforme\nTests sur Application Web multi navigateur\nAnalyser les résultats et remonter les anomalies.\nParticiper à l’évaluation globale de la qualité des livrables et l’organisation des déploiements.\nMettre en place des mécanismes d’automatisation des tests.\nParticiper à l’assistance du Support technique client\nNOTRE RECHERCHE\nVous êtes à l’aise avec la lecture de plans techniques et souhaitez intervenir sur des projets de génie civil exigeants, dans un environnement structuré et collaboratif.\nCompétences attendues\nWeb / Mobile :\nTest iOs / AndroidAutomatisation Selenium / Python / AppiumCompréhension de traces et logs Produits\nProduit :\nTest fonctionnel en environnementIntégration logicielleGestion des tests et anomalies X-Ray / JIRA / TestLink\nProfil Recherché\nFormation supérieure (Bac+5)\n2 à 3 ans d’expérience réussie dans un contexte de Validation d’environnement technique complexe.\nMaîtrise des tests fonctionnels et méthodes de validation et d’automatisation de tests.\nTravail en équipe et collaboration avec les équipes développeurs dans un contexte iOt.\nCurieux, autonome, force de proposition, esprit d’analyse et sens du détail.\nBon niveau rédactionnel\nMaîtrise technique de l'Anglais\nConditions\nPoste en CDI basé au Sud Est Parisien\nFourchette de salaire : entre 42K€ et 47K€ selon profil.\n#LI-ABGI",
+    "company_headquarters": "Charbonnières, France",
+    "company_founded_year": "1987",
+    "company_industry": "Services d’assistance informatique",
+    "company_revenue": "Entre 100 et 500 millions de dollars US",
+    "company_size": "De 1 001 à 5 000 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Informatique",
+    "company_website": "https://www.visiativ.com/",
+    "percentage_that_recommend_company_to_a friend": 0.66,
+    "percentage_that_approve_of_ceo": 0.88,
+    "company_ceo": "Laurent FIARD ",
+    "company_career_opportunities_rating": 3.3,
+    "company_comp_and_benefits_rating": 3.1,
+    "company_culture_and_values_rating": 3.3,
+    "company_senior_management_rating": 3.5,
+    "company_work/life_balance_rating": 3.4,
+    "reviews_by_same_job_pros": [
+      "Amazing colleagues, variety of work, self organization, remote access",
+      "Super entreprise, bonne communication, beaux locaux."
+    ],
+    "reviews_by_same_job_cons": [
+      "le ratio Salarié qui produit de la valeur VS Management est en déséquilibre : Beaucoup d'improductif",
+      "Low salaries",
+      "Not much clarity about growth opportunities."
+    ],
+    "company_benefits_rating": 4,
+    "employee_benefit_reviews": [
+      "Prime d'intéressement et de participation, cadeaux de Noël et de Rentrée, bonne couverture santé.",
+      "CSE\nTickets restaurant\nEpargne salariale",
+      "quelques avantages comme la participation et l'intéressement"
+    ],
+    "job_posting_id": "1010156933174",
+    "company_id": "1126828",
+    "pay_range_Employer_est": "42000 - 47000",
+    "pay_median_employer": 44500,
+    "pay_range_currency": "EUR",
+    "pay_type": "ANNUAL",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:10.062Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-validation-qa-mobile-fh-visiativ-JV_IC2864777_KO0,33_KE34,42.htm?jl=1010156933174",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-data-fh-agence-technique-de-l-information-sur-l-hospitalisation-lyon-JV_IC2864777_KO0,17_KE18,78.htm?jl=1010316693229",
+    "company_name": "Agence technique de l'information sur l'hospitalisation - Lyon",
+    "company_rating": 0,
+    "job_title": "Ingénieur DATA F/H",
+    "job_location": "Lyon",
+    "job_overview": "Détails de l’offre\nPoste proposé\nIngénieur DATA F/H\nContrat\nCDI\nDescriptif\nDescription de la direction :\n\nL'Agence technique de l'information sur l'hospitalisation (ATIH), est un établissement public de l'État à caractère administratif placé sous la tutelle des ministres chargés de la santé, des affaires sociales et de la sécurité sociale. Le siège de l'agence se trouve à Lyon et une antenne est installée à Paris.\n\n\nL'agence est chargée de :\n\nLa collecte, l'hébergement, la restitution de l'activité médico-économique et des données des établissements de santé\nL'élaboration du recueil, du traitement et de l'accès aux données du tableau de bord de la performance dans le secteur médico-social\nLa gestion technique des dispositifs de financement des établissements sanitaires et médicosociaux\nLa réalisation d'études sur les coûts des établissements sanitaires et médico-sociaux\nL'élaboration et la maintenance des nomenclatures de santé\nLes analyses, les études et les travaux de recherche sur les données de santé\nLe recueil, l'analyse et la diffusion des données pour évaluer la qualité des prises en charge, la satisfaction des patients\nLa participation à la gestion d'alertes sanitaires\n\nLa direction DATA de l'ATIH, c'est une équipe dynamique et investie de 18 personnes chargées de :\n\nRépondre aux demandes de traitements de données\nRéaliser et mettre à disposition des bases de données nationales (PMSI, Résumés de Passages aux Urgences) en interne et sur Data Expert\nExploiter les informations des enquêtes sur les médicaments\nRestituer des données des séjours hospitaliers sur différentes plateformes à destination des acteurs de la santé, publics ou privés : Data Essentiel, Data Avancé et Data Expert.\nGérer des conventions et des accès aux données, superviser les exports de données\nAlimenter le Système national des données de santé (SNDS)\nConstituer des tableaux de synthèse des données transmises pour les établissements de santé et les ARS afin de les accompagner dans la collecte des données, le contrôle et la validation des données\nAider à l'exploitation des données en proposant des référentiels, des nomenclatures\nMettre en place la solution de stockage des données Teradata\nManager l'ensemble de la chaîne de traitement de la donnée\nIntégrer les données hospitalières et médico-sociales\n\n\nDescription du poste :\n\nL'ATIH cherche un-e spécialiste de l'ingénierie des données pour automatiser l'intégration et les traitements des données hospitalières et médico-sociales collectées par l'agence et mises à disposition auprès d'utilisateurs externes.\n\n\nVotre rôle sera de :\n\nMaintenir les pipelines de données (ETL et ELT) :\n\nEn collaboration avec les statisticiens, maintenir et faire évoluer les flux de transformation et d'intégration des données, notamment en Parquet et MySQL vers Teradata, avec l'utilisation de DBT.\nVeiller à la performance, la fiabilité et la reproductibilité des traitements sur des volumes importants de données.\nContribuer à la supervision des traitements : suivi des exécutions, analyse des erreurs, gestion des reprises et amélioration de la robustesse des pipelines.\nAssister les statisticiens dans l'intégration et le déploiement continus des traitements, avec Git et ArgoWorkflows dans un environnement Kubernetes.\nContribuer à la mise en oeuvre des bonnes pratiques de versionnement, tests, CI/CD, traçabilité et documentation.\n\nÊtre l'interface entre les directions DATA (statisticiens) et informatique (devOps) :\n\nAider les statisticiens à identifier et formaliser et prioriser leurs besoins en matière d'infrastructure, d'industrialisation et de DevOps.\nEtudier avec l'équipe DevOps les solutions techniques adaptées et accompagner leur mise en oeuvre.\nFaciliter l'appropriation par les collègues des environnements et outils mis à leur disposition.\nContribuer à la documentation et à la diffusion des bonnes pratiques.\n\nRenforcer la résilience du système de gestion de bases de données (SGBD) :\n\nParticiper à l'optimisation des traitements et des requêtes sur des volumétries importantes.\nVeiller à la sécurisation des traitements et des flux de données, notamment dans le contexte de données hospitalières et médico-sociales.\nContribuer à la standardisation et à la mutualisation des composants et méthodes de traitement.\nAnalyser les usages et performances du SGBD actuel (Teradata).\nProposer des améliorations en termes de résilience, de sécurité et de souveraineté.\n\nRenforcer l'automatisation des applications de datavisualisation :\n\nEn lien avec l'équipe chargée des restitutions de données (applications de datavisualisation en RShiny), maintenir et faire évoluer la chaîne de CI/CD pour automatiser et sécuriser les mises en production et les évolutions des applications.\n\nAssurer une veille technologique sur la thématique de l'automatisation des flux d'intégration et de transformation de la donnée.\n\n\nVous justifiez d'au moins 5 ans d'expérience sur un poste similaire en ingénierie de données ? Vous êtes à l'aise en Python et SQL et avez déjà industrialisé des pipelines ETL/ELT sur de gros volumes ? Vous appréciez une approche fonctionnelle (transformations pures, testables et composables) ? Vous maitrisez les outils collaboratifs de versioning et les pipelines d'intégration en continu (Git, Argo Workflows ) ? Vous portez un vif intérêt pour le développement de packages, et la programmation assistée par IA ? Vous êtes à l'aise avec les outils de ticketing pour suivre et gérer vos projets ? Vous aimez travailler en équipe et transmettre vos compétences ? Les concepts de l'économie en santé ainsi\n\nque le PMSI ne vous sont pas étrangers ? Vous connaissez le domaine hospitalier ou le secteur médicosocial ?\n\nVenez nous rejoindre !\n\n\n\nCompétences requises :\n\nConnaissances théoriques et diplômes :\n\nDiplôme en statistique, informatique, ingénierie de niveau Bac + 5\nExpertise en programmation Python et/ou R, SQL\nLogiciel de stockage, gestion et versionning de codes (Github) nécessaire aux collaborations et au travail d'équipe\nGestion de bases de données à forte volumétrie\nOrchestration des flux (Argo Workflows)\nProcessus d'extraction, transformation et chargement (ETL)\n\nExpérience, connaissances pratiques :\n\nCapacité à interagir avec les bases de données, à automatiser des flux d'ETL/ELT.\nCapacité à mettre en oeuvre un pipeline d'orchestration de traitements de la donnée, dans un environnement conteneurisé.\nBonne compréhension des besoins métier et capacité à travailler en étroite collaboration avec les équipes techniques (DevOps) et fonctionnelles (statisticiens) tout en utilisant les outils collaboratifs et de déploiement mis à disposition 5 ans d'expérience minimum dans un poste similaire\nUne connaissance du domaine de la santé et de ses bases de données (SNDS, PMSI, SAE, FINESS, entrepôts hospitaliers, terminologies médicales) sera valorisée.\n\nSavoir être (comportement et attitude) :\n\nGrandes compétences numériques et analytiques\nRigueur scientifique F/H\nQualités d'analyse et de synthèse\nCuriosité intellectuelle, esprit d'initiative et autonomie\nQualités relationnelles, grande aptitude à travailler en équipe\nPédagogie, capacité à transmettre ses connaissances\nRéactivité et une bonne organisation dans le travail permettant de gérer plusieurs travaux concomitants\n\n\nConditions de travail :\n\nCatégorie : Catégorie 1\nType de contrat : CDI\nPrise de fonction souhaitée : 4 janvier 2027\nLieu : Le poste est situé à Lyon (69).\nAffectation : Direction DATA (Demandes, Accès, Traitements et Analyses des données)\nDate limite de candidature : 11/12/2026\nPersonne à contacter\nService recrutement\nRéférence du poste à rappeler SG/GRH 2026-755\nrecrutement@example.com\nEtablissement\nAgence technique de l'information sur l'hospitalisation ATIH (Lyon)\n\n117 boulevard Marius Vivier Merle\n\n69329 Lyon\nJe candidate!",
+    "job_posting_id": "1010316693229",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f7404c0a581373c0b7be6af&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_ab0bd0c4&cb=1797166204175&jobListingId=1010316693229&jrtk=5-yul1-3-1k9nn816q24ssj00",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:10.705Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-data-fh-agence-technique-de-l-information-sur-l-hospitalisation-lyon-JV_IC2864777_KO0,17_KE18,78.htm?jl=1010316693229",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/d%C3%A9veloppeur-se-teamcenter-plm-lyon-sopra-steria-JV_IC2864776_KO0,34_KE35,47.htm?jl=1010348520508",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-Sopra-Steria-EI_IE466295.16,28.htm",
+    "company_name": "Sopra Steria",
+    "company_rating": 3.5,
+    "job_title": "Développeur/se Teamcenter - PLM - Lyon",
+    "job_location": "Limonest",
+    "job_overview": "Description de l'entreprise\nS’appuyant sur son savoir-faire des produits complexes de haute technologie, la vocation de CIMPA est de fournir à ses clients un avantage concurrentiel en améliorant l'efficacité opérationnelle tout au long du cycle de vie du produit. Complexité technologique, long cycle de de vie, exigences de sûreté et sécurité, chaine logistique multi-dimensionnelle… : nous nous engageons pour transformer, optimiser et renforcer l’approche de conception et production industrielles et les systèmes d’information associés.\nNos services complets et modulaires autour du Product Lifecycle Management (PLM) couvrent chaque étape du cycle de vie du produit : la conception du produit, sa fabrication, l'entrée en service jusqu’à la maintenance et le support. La connaissance du métier industriel de nos clients conjuguée à notre savoir-faire dans les technologies de l’information fait notre force. Nous intervenons auprès des différentes Directions et Fonctions qui suivent l’évolution du produit.\nCIMPA s'adresse à l'industrie manufacturière, ainsi qu'aux fournisseurs des grands donneurs d’ordre, opérateurs, partenaires et clients, dans le secteur de l’aéronautique, de la défense, de l’énergie et du transport.\nDescription du poste\nVotre futur environnement de travail :\nRejoignez CIMPA et participez à une formidable Aventure Humaine et Technologique, au cœur de la Transformation Digitale !\nVous collaborez en interne avec des équipes pluridisciplinaires (consultants, management, direction industrielle) pour accompagner nos clients grands industriels.\nEt si vous rejoigniez nos équipes en tant que Développeur/se Teamcenter?\nVos missions:\nÉchanger avec les équipes métier pour comprendre leurs besoins et privilégier les fonctionnalités standard de Teamcenter qui y répondent\nFaire évoluer le modèle de données avec BMIDE et développer des extensions serveur et des traitements avec ITK\nAdapter les workflows et, selon le projet, contribuer aux intégrations via les API SOA et aux personnalisations d’Active Workspace\nTester les évolutions, diagnostiquer les anomalies et préparer les livraisons en équipe : revues de code, documentation et vérifications lors des montées de version\nQualifications\nParlons de vous:\nDe formation supérieure Bac+5 de type Ecole d’Ingénieur/Informatique, vous justifiez d'au moins 3 ans d’expérience dans la programmation objet pour le secteur de l’Energie, Aéronautique, Défense, Transport ou l’Industrie Automobile ?\nVous maitrisez les langages Java, C++, CAA, Python, Javascript, HTML/CSS/JS, SQL?\nVous avez déjà pris part à des projets de déploiement informatique autour des solutions PLM Teamcenter?\nUne expérience de travail en mode Agile au sein de sociétés de services est fortement appréciée\nVous êtes autonome et proactif/ve?\nVous êtes reconnu/e pour votre capacité d’adaptation et votre organisation?\nAlors ce poste est fait pour vous!\nInformations complémentaires\nS’appuyant sur son savoir-faire des produits complexes de haute technologie, la vocation de CIMPA est de fournir à ses clients un avantage concurrentiel en améliorant l'efficacité opérationnelle tout au long du cycle de vie du produit. Complexité technologique, long cycle de de vie, exigences de sûreté et sécurité, chaine logistique multi-dimensionnelle… : nous nous engageons pour transformer, optimiser et renforcer l’approche de conception et production industrielles et les systèmes d’information associés.\nNos services complets et modulaires autour du Product Lifecycle Management (PLM) couvrent chaque étape du cycle de vie du produit : la conception du produit, sa fabrication, l'entrée en service jusqu’à la maintenance et le support. La connaissance du métier industriel de nos clients conjuguée à notre savoir-faire dans les technologies de l’information fait notre force. Nous intervenons auprès des différentes Directions et Fonctions qui suivent l’évolution du produit.\nCIMPA s'adresse à l'industrie manufacturière, ainsi qu'aux fournisseurs des grands donneurs d’ordre, opérateurs, partenaires et clients, dans le secteur de l’aéronautique, de la défense, de l’énergie et du transport.\nVenir au sein de CIMPA, c’est :\nS’impliquer dans de nombreux projets dont vous êtes moteur afin de renforcer la notoriété de notre entreprise et l’engagement de nos équipes,\nAvoir le goût du challenge pour réussir vos missions à temps,\nDévelopper votre autonomie et votre sens de l’initiative,\nDévelopper une compétence métier,\nProfiter d’un encadrement bienveillant.\nThe world is how we shape it.\nFiche emploi : PLM Developer P2\nGroupe-Classe: F11\n#LI-HYBRID #CIMPA #PLM #industrie4.0 #usinedufutur #recrutement #soprasteria\nEmployeur inclusif et engagé, notre société œuvre chaque jour pour lutter contre toute forme de discrimination et favoriser un environnement de travail respectueux. C’est pourquoi, attachés à la mixité et à la diversité, nous encourageons toutes les candidatures et tous les profils.\nhttps://www.soprasteria.fr/nous-connaitre/nos-engagements",
+    "company_headquarters": "Annecy, France",
+    "company_founded_year": "1968",
+    "company_industry": "Services d’assistance informatique",
+    "company_revenue": "Entre 1 et 5 milliards de dollars US",
+    "company_size": "Plus de 10 000 employés",
+    "company_type": "Entreprise cotée en bourse",
+    "company_sector": "Informatique",
+    "company_website": "https://www.soprasteria.com/careers",
+    "percentage_that_recommend_company_to_a friend": 0.67,
+    "percentage_that_approve_of_ceo": 0.85,
+    "company_ceo": "Rajesh Krishnamurthy",
+    "company_career_opportunities_rating": 3.3,
+    "company_comp_and_benefits_rating": 3,
+    "company_culture_and_values_rating": 3.5,
+    "company_senior_management_rating": 3.2,
+    "company_work/life_balance_rating": 3.9,
+    "reviews_by_same_job_pros": [
+      "Bon relationnel avec le management.",
+      "Stabilité de l'emploi, il est facile de retrouver une mission.",
+      "Télétravail flexible",
+      "Good benefits with remote work options"
+    ],
+    "reviews_by_same_job_cons": [
+      "Un salaire d'esn donc au mieux dans la moyenne des salaires tech, un management parfois toxique",
+      "Il faut se battre pour trouver une mission, et donc accepter des missions potentiellement non adaptées.",
+      "No inconvenients for this company, except the small salaries and huge taxes that are typical to the whole French IT market"
+    ],
+    "company_benefits_rating": 3.6,
+    "employee_benefit_reviews": [
+      "D'après les avis de salariés et les documents public : le salaire et les augmentation",
+      "Globalement ok, sans plus. 5/10",
+      "Basique tickets resto et réductions (ridicules) via catalogue en ligne "
+    ],
+    "job_posting_id": "1010348520508",
+    "company_id": "466295",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f73ff8f8e01b259afafecf2&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_d9f3041e&cb=1797166202881&jobListingId=1010348520508&jrtk=5-yul1-3-1k9nn7vti2i33h00",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:11.664Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/d%C3%A9veloppeur-se-teamcenter-plm-lyon-sopra-steria-JV_IC2864776_KO0,34_KE35,47.htm?jl=1010348520508",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/d%C3%A9veloppeur-se-logiciel-scientifique-scientific-software-developer-ge-vernova-JV_IC2864096_KO0,66_KE67,77.htm?jl=1010289618783",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-GE-Vernova-EI_IE740889.16,26.htm",
+    "company_name": "GE Vernova",
+    "company_rating": 3.9,
+    "job_title": "Développeur.se Logiciel Scientifique (Scientific Software Developer)",
+    "job_location": "Villeurbanne",
+    "job_overview": "Vous rejoindrez notre équipe de développement R&D au sein du HVTRC (High Voltage Technology Research Center) à Villeurbanne, où vous contribuerez activement à l'évolution de notre logiciel interne de simulation multiphysique. Ce logiciel est un pilier technologique essentiel pour la conception des disjoncteurs haute tension de nouvelle génération, notamment dans le cadre de la décarbonation et de la transition vers des équipements sans SF6. Vous apporterez votre expertise en développement logiciel et en méthodes numériques pour modéliser des phénomènes physiques complexes, en collaboration avec une équipe d'experts passionnés.\n\n\nYou will join our R&D development team at the HVTRC (High Voltage Technology Research Center) in Villeurbanne, where you will actively contribute to the evolution of our internal multi-physics simulation software. This software is a critical technological pillar for the design of next-generation high-voltage circuit breakers, particularly in the context of decarbonization and the transition toward SF6-free equipment. You will provide your expertise in software development and numerical methods to model complex physical phenomena in collaboration with a team of passionate experts.\nJob Description\nGE Vernova & Grid Solutions est une société mondiale du secteur de l'énergie s'appuyant sur plus de 130 ans d'expérience dans la résolution des défis mondiaux. GE Vernova contribue à la transition énergétique en continuant à électrifier le monde tout en s'efforçant de le décarboner. GE Vernova aide ses clients à alimenter les territoires en énergie et à fournir l'électricité indispensable à la santé, la sécurité et à l'amélioration de la qualité de vie. GE Vernova emploie plus de 80 000 personnes dans plus de 140 pays. L'activité Grid Solutions de GE Vernova électrifie le monde grâce à des technologies et des systèmes avancés de réseau, permettant la transmission et la distribution de l'énergie du point de production au point de consommation, et soutenant une transition énergétique décarbonée et sécurisée.\n\nSur son site industriel situé à Villeurbanne (France), Grid Solutions conçoit, teste et fabrique des disjoncteurs haute tension destinés à ses clients nationaux et internationaux. Sur ce même site se situe le centre de recherche de l’appareillage nommé HVTRC (High Voltage Technology Research Center), qui est centre mondial R&D dédié au développement des nouvelles technologies de pointe pour accompagner la décarbonation et sécuriser les réseaux électriques. Dans ce contexte, l’équipe R&D développe un logiciel interne de simulation multiphysique. Son rôle : modéliser les phénomènes liés à la coupure des courants et tensions de défaut dans les disjoncteurs HT modernes. Ce projet constitue une brique technologique majeure pour réussir la transition vers des équipements respectueux de l’environnement (sans SF6).\n\nStack Technologique :\n\nMéthodes numériques : Frontières immergées (Immersed Boundary Method - IBM) et Volumes Finies (Finite Volume Method - FVM)\n\nMaillage : Raffinement adaptatif (AMR) propulsé par le framework AMReX\n\nPerformance (HPC) : Parallélisme en mémoire partagée, distribuée et accélération par GPU\n\nÉcosystème :\n\nCommunauté d’experts dans le domaine de la Haute Tension\nCollaborations académiques actives\n\nCe que vous ferez :\n\nDéveloppement du solveur multiphysique : Participer activement à l'implémentation de nouvelles fonctionnalités et à l'amélioration des modèles existants au sein du cœur du solveur multiphysique 2D/3D. Vous contribuerez à la modélisation et à la simulation de physiques complexes couplées (ex. MHD, rayonnement thermique, ablation,CFD) en utilisant les méthodes IBM/FVM et le raffinement de maillage adaptatif (AMReX) dans un environnement HPC.\n\nContribution à l'architecture logicielle : Proposer des améliorations et participer aux discussions techniques relatives aux structures de données, aux interfaces inter-modules, aux stratégies de parallélisation HPC et à l'intégration de bibliothèques open source (Kokkos, AMReX, PETSc).\n\nQualité logicielle : Appliquer rigoureusement les meilleures pratiques de développement en réalisant des tests unitaires et d'intégration, en participant activement aux revues de code et en contribuant à la rédaction d'une documentation technique claire et exhaustive.\n\nVeille technologique R&D : Vous vous tiendrez informé des avancées dans le domaine des méthodes numériques (notamment la physique des plasmas d'arc) et contribuerez à l'évaluation de nouvelles approches et technologies pertinentes pour le projet.\n\nLe profil que nous recherchons :\n\nFormation : Titulaire d'un Doctorat / PhD en simulation numérique (CFD, mécanique des fluides, mathématiques appliquées, physique des plasmas d'arc électrique ou équivalent) OU d'un diplôme d’ingénieur ou Master (Bac+5) avec une spécialisation en calcul scientifique, mécanique des fluides ou physique numérique.\n\nExpérience : Une première expérience réussie (2-5 ans post-diplôme, ou stages/projets industriels significatifs pour les profils PhD) dans le développement de codes de simulation numérique, idéalement dans un contexte industriel.\n\nLangages : Bonne maîtrise de C++ (idéalement C++ 17/20) et de Python.\n\nMéthodes numériques : Connaissance solide ou première pratique des approches Volumes Finis (FVM), Frontières Immergées (IBM) ou Éléments Finis (FEM) appliquées à des systèmes multiphysiques.\n\nCulture technique : Familiarité avec les outils de versioning (Git), les principes des tests unitaires, de l'intégration continue (CI/CD) et de la revue de code.\n\nCe qui fera la différence :\n\nExpérience avec le framework AMReX ou tout autre framework de raffinement de maillage adaptatif (AMR).\nSensibilité aux différents architectures et patrons de conception de l'ingénierie logicielle\nConnaissance des principes de la physique des arcs électriques / plasmas thermiques basse température / MHD.\nFamiliarité avec le développement HPC : MPI, OpenMP, CUDA/HIP, SLURM.\nExpérience avec l'intégration et la contribution à des technologies open-source.\nLangue : Maîtrise du français à l'oral.\n\nCe qu'on vous offre :\n\nUn projet à fort enjeu industriel et scientifique, à l'intersection du calcul scientifique performant et de la physique de la coupure haute tension.\n\nUn stack technologique moderne, une équipe soudée et une culture d'excellence technique.\n\nAccès à des infrastructures HPC de pointe.\n\nDes collaborations académiques internationales actives.\n\nL'opportunité de contribuer à des conférences, publications et brevets – la R&D est au cœur de nos priorités.\n\nÉvolution de carrière : Des possibilités d'évolution vers des rôles de spécialiste technique, d'expert ou de Team Leader à terme.\n\nVilleurbanne, au cœur de Lyon – reconnue pour sa qualité de vie.\n-\nAbout GE Vernova & Grid Solutions\n\nGE Vernova is a global energy leader with over 130 years of experience tackling the world’s toughest challenges. We are driving the energy transition by electrifying the world while working to decarbonize it. With over 80,000 employees across more than 140 countries, our Grid Solutions business provides advanced technologies and systems to support a secure and decarbonized energy future.\n\nAt our industrial site in Villeurbanne, Grid Solutions designs, tests, and manufactures high-voltage circuit breakers for global markets. The site hosts the HVTRC, a world-class R&D hub dedicated to developing cutting-edge technologies to support the energy transition.\n\nTechnology Stack\n\nNumerical Methods: Immersed Boundary Method (IBM) and Finite Volume Method (FVM).\n\nMeshing: Adaptive Mesh Refinement (AMR) powered by the AMReX framework.\n\nPerformance (HPC): Shared/distributed memory parallelism and GPU acceleration.\n\nEcosystem: A community of high-voltage experts and active academic collaborations.\n\nKey Responsibilities\n\nMulti-physics Solver Development: Actively participate in implementing new features and improving existing models within the core 2D/3D multi-physics solver.\n\nModel and simulate complex coupled physics (e.g., MHD, thermal radiation, ablation, CFD) using IBM/FVM and AMReX in an HPC environment.\n\nSoftware Architecture: Propose improvements and contribute to technical discussions regarding data structures, inter-module interfaces, HPC parallelization strategies, and the integration of open-source libraries (Kokkos, AMReX, PETSc).\n\nSoftware Quality: Rigorously apply development best practices by performing unit and integration tests, participating in code reviews, and contributing to clear and comprehensive technical documentation.\n\nR&D Technology Watch: Stay informed of advancements in numerical methods (particularly arc plasma physics) and evaluate new approaches and technologies relevant to the project.\n\nProfile Requirements\n\nEducation: PhD in numerical simulation (CFD, fluid mechanics, applied mathematics, arc plasma physics, or equivalent) OR an Engineering/Master’s degree with a specialization in scientific computing, fluid mechanics, or numerical physics.\n\nExperience: Proven experience (2–5 years post-degree, or significant industrial internships/projects for PhDs) in developing numerical simulation codes, ideally in an industrial context.\n\nLanguages: Proficiency in C++ (ideally C++ 17/20) and Python.\n\nNumerical Methods: Solid knowledge or practical experience with Finite Volume (FVM), Immersed Boundary (IBM), or Finite Element (FEM) methods applied to multi-physics systems.\n\nTechnical Culture: Familiarity with version control (Git), unit testing, CI/CD, and code review processes.\n\nLanguage Requirement: Professional proficiency in spoken French is required for daily work and professional interactions.\n\nPreferred Skills:\n\nExperience with the AMReX framework or other AMR frameworks.\n\nUnderstanding of software engineering design patterns.\n\nKnowledge of arc physics / low-temperature thermal plasmas / MHD.\n\nFamiliarity with HPC development: MPI, OpenMP, CUDA/HIP, SLURM.\n\nExperience contributing to open-source technologies.\n\nWhat We Offer\n\nA high-stakes industrial and scientific project at the intersection of high-performance computing and high-voltage physics.\n\nA modern tech stack, a tight-knit team, and a culture of technical excellence.\n\nAccess to state-of-the-art HPC infrastructure.\n\nActive international academic collaborations.\n\nThe opportunity to contribute to conferences, publications, and patents.\n\nCareer growth paths toward technical specialist, expert, or Team Leader roles.\n\nA location in Villeurbanne, in the heart of the vibrant Lyon area.\n\n\n\nAdditional Information\nRelocation Assistance Provided: No",
+    "company_headquarters": "Cambridge, États-Unis",
+    "company_founded_year": "1892",
+    "company_industry": "Énergie et infrastructures",
+    "company_revenue": "Plus de 10 milliards de dollars US",
+    "company_size": "Plus de 10 000 employés",
+    "company_type": "Entreprise cotée en bourse",
+    "company_sector": "Énergie et exploitation des ressources naturelles",
+    "company_website": "https://www.gevernova.com/",
+    "percentage_that_recommend_company_to_a friend": 0.75,
+    "percentage_that_approve_of_ceo": 0.84,
+    "company_ceo": "Scott Strazik",
+    "company_career_opportunities_rating": 3.6,
+    "company_comp_and_benefits_rating": 3.7,
+    "company_culture_and_values_rating": 3.9,
+    "company_senior_management_rating": 3.3,
+    "company_work/life_balance_rating": 3.8,
+    "reviews_by_same_job_pros": [
+      "Management assez \"humain\"."
+    ],
+    "company_benefits_rating": 4.1,
+    "employee_benefit_reviews": [
+      "offre les benefices classiques aux employes: Cheques dejeune, places de cinema, cheques vacances, reduction activites sportives..",
+      "Bonne mutuelle\nTicket restaurant \nIntéressement ",
+      "Certains avantages peuvent se réduire au fil des années  "
+    ],
+    "job_posting_id": "1010289618783",
+    "company_id": "740889",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f7405f78900c418d9f41d9b&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_54891c48&cb=1797166204498&jobListingId=1010289618783&jrtk=5-yul1-3-1k9nn81gj2jrdk01",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:15.034Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/d%C3%A9veloppeur-se-logiciel-scientifique-scientific-software-developer-ge-vernova-JV_IC2864096_KO0,66_KE67,77.htm?jl=1010289618783",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-support-r%C3%A9seau-datacenter-hf-dcs-easyware-JV_IC2826436_KO0,38_KE39,51.htm?jl=1010298424762",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-DCS-easyware-EI_IE1029223.16,28.htm",
+    "company_name": "DCS EASYWARE",
+    "company_rating": 2.8,
+    "job_title": "Ingénieur support réseau datacenter (H/F)",
+    "job_location": "Tassin",
+    "job_overview": "Dans le cadre du renforcement de nos équipes, nous recherchons un(e) Ingénieur(e) Réseau Datacenter pour intervenir sur l'exploitation, le support et l'évolution d'infrastructures réseau critiques.\n\nAu sein d'une équipe de 17 experts répartis entre Lyon et Strasbourg, vous serez notamment amené(e) à :\n\n\nAssurer le support et le maintien en conditions opérationnelles des infrastructures réseau Datacenter\nDiagnostiquer et résoudre les incidents réseau en environnement de production\nPrendre en charge les demandes de prestations et coordonner les interventions techniques\nAdministrer et configurer les équipements réseau Cisco Nexus / Arista\nParticiper aux opérations de maintenance et d'évolution des infrastructures : remplacement de matériels, upgrades et mises à jour\nContribuer à la fiabilisation et à la sécurisation des environnements réseau\nVous interviendrez principalement sur des activités de support et d'exploitation, en collaboration avec une équipe expérimentée qui vous accompagnera dans votre montée en compétences\n\n\n\n\nProfil candidat:\n\n\nEt si on parlait de vous ?\n\n\nIssu(e) d'une formation en informatique ou réseaux (Bac+2 à Bac+5), vous disposez de solides compétences en réseaux, acquises au cours de votre formation ou de vos expériences professionnelles.\n\n\nVous maîtrisez notamment :\n\n\nCisco Nexus et/ou Arista : configuration et exploitation de switchs et routeurs\nRoutage : BGP, OSPF\nTechnologies Datacenter : EVPN/VXLAN, MLAG, vPC\nLoad balancing : F5 LTM/GTM ou A10\nDiagnostic et résolution d'incidents réseau en production\nDes connaissances en MPLS, QoS, supervision réseau (SNMP), Python, Linux ou en sécurité réseau (hardening, gestion des vulnérabilités) seront appréciées\n\nRigoureux(se), curieux(se) et doté(e) d'un bon esprit d'analyse, vous savez garder votre sang-froid face aux incidents critiques et appréciez le travail en équipe.\n\n\nPourquoi nous rejoindre :\n\nOpportunités d?évolution : parcours de carrière personnalisé, mobilité interne\n\nEntreprise à taille humaine, esprit d?équipe et bienveillance : entraide, culture du feedback, management de proximité\n\nMissions variées et innovantes : projets en lien avec les dernières tendances tech\n\nTélétravail : home office (flexibilité)\n\nRémunération attractive : paniers repas 6,60?, prime ancienneté, prime de vacances, CE, participation, prime de cooptation\n\nUn accélérateur de carrière et formation continue : chez nous, chaque collaborateur bénéficie d?un accompagnement personnalisé pour évoluer\n\n\n\nChez DCS, entreprise certifiée ISO 9001 et ISO 27001, la vigilance en matière de cybersécurité (protection et confidentialité des données, devoir de discrétion, etc.) fait partie intégrante de nos métiers et de notre engagement auprès de nos clients.\n\nHandi-accueillante et engagée en faveur de l?inclusion, notre entreprise ouvre l?ensemble de ses postes aux personnes en situation de handicap.\n\n\nEnvie d'occuper un poste polyvalent, au c?ur de la gestion des équipements informatiques ? Rejoignez DCS et contribuez à la qualité de service de nos environnements IT !",
+    "company_headquarters": "Lyon, France",
+    "company_founded_year": "1970",
+    "company_industry": "Services d’assistance informatique",
+    "company_revenue": "Entre 25 et 100 millions de dollars US",
+    "company_size": "De 501 à 1 000 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Informatique",
+    "company_website": "https://www.dcsit-group.com/",
+    "percentage_that_recommend_company_to_a friend": 0.44,
+    "percentage_that_approve_of_ceo": 0.53,
+    "company_ceo": "Fabienne DALLIERE ",
+    "company_career_opportunities_rating": 2.2,
+    "company_comp_and_benefits_rating": 2.4,
+    "company_culture_and_values_rating": 2.4,
+    "company_senior_management_rating": 2.2,
+    "company_work/life_balance_rating": 2.6,
+    "reviews_by_same_job_cons": [
+      "Peu de management"
+    ],
+    "company_benefits_rating": 3.8,
+    "employee_benefit_reviews": [
+      "Très bons avantages, adaptés aux postes occupés",
+      "Indemnités repas :6,6€ net par jour travaillé et prime d’ancienneté à partir de deux ans d’ancienneté seule esn où j’ai travaillé qui propose cela",
+      "Prime d'intéressement, quelques chèques cadeaux dans l'année, places de ciné à prix réduits"
+    ],
+    "job_posting_id": "1010298424762",
+    "company_id": "1029223",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f73f225a799dfa313760f22&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_c77c7014&cb=1797166199435&jobListingId=1010298424762&jrtk=5-yul1-3-1k9nn7si623b2i00",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:17.486Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-support-r%C3%A9seau-datacenter-hf-dcs-easyware-JV_IC2826436_KO0,38_KE39,51.htm?jl=1010298424762",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-devsecops-plateforme-data-hf-lyon-smile-JV_IC2864096_KO0,43_KE44,49.htm?jl=1010285472644",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-Smile-EI_IE1044716.16,21.htm",
+    "company_name": "Smile Group",
+    "company_rating": 3.3,
+    "job_title": "Ingénieur DevSecOps (Plateforme Data) H/F – Lyon",
+    "job_location": "Villeurbanne",
+    "job_overview": "Chez Smile, on construit des solutions numériques ouvertes, performantes et durables, pour des acteurs majeurs de la protection sociale, de l'assurance, du retail, du secteur public ou de la finance. Pas de techno imposée : on choisit les bons outils et on les maîtrise de bout en bout. 1 500 experts à travers l'Europe, et une culture où le partage de savoir se mesure, pas se déclame.\nLa mission\nAu sein d'un projet stratégique pour un acteur majeur de la protection sociale et de l'assurance, vous concevez, développez et sécurisez les composants d'une plateforme Data moderne. Votre rôle se joue en trois temps.\nConcevoir et développerC'est vous qui êtes garant de l'architecture technique et applicative des outils de la plateforme.\nConcevoir et développer les composants d'outillage Data en s'appuyant sur des scripts robustes (Python, Bash, SQL).\nParticiper activement aux chiffrages dans le cadre des nouveaux projets et des évolutions.\nDéployer et sécuriser\nC'est vous qui êtes responsable de la robustesse des déploiements et du respect strict des normes de sécurité de l'entreprise.\nCréer, gérer et automatiser les pipelines de déploiement (Gitlab CI, Harbor) sur le Cloud AWS.\nMettre en œuvre les politiques de sécurité au cœur du SI, réaliser les check-lists de mise en production et installer les composants.\nAccompagner et exploiter\nVous travaillez en synergie et au quotidien avec les développeurs du Centre de Solution Data.\nSensibiliser les équipes techniques aux exigences de sécurité et aux bonnes pratiques.\nGarantir l'exploitabilité de la plateforme (ordonnancement, performance) et participer au diagnostic des incidents de production.\nSmile s'engage pour un environnement où la diversité est une force et l'inclusion un pilier. Chaque talent est reconnu, respecté et encouragé à aller plus loin.\nVotre environnement\nCloud & Infrastructure : AWS\nUsine logicielle & DevOps : Gitlab CI, Harbor\nLangages de script & BDD : Python, Bash, SQL (Expertise forte)\nÉcosystème Data : Snowflake, Matillion, Datagalaxy\nVotre profil\nVous avez au moins 3 ans d'expérience en ingénierie DevSecOps ou DataOps et l'envie de progresser dans un cadre où l'expertise est reconnue. On parie que vous cochez aussi ces cases :\nMaîtrise des langages de scripting (Python, Bash) et de SQL (ingestion de données).\nSolide expérience sur les outils de CI/CD et l'environnement Cloud AWS.\nSensibilité accrue aux enjeux de sécurité applicative et d'infrastructure.\nAnglais professionnel technique.\nVotre future Agence Avec plus de 100 passionnés, l'agence de Lyon est un terrain de jeu pour les experts et les curieux qui veulent progresser et innover.\nPourquoi Smile\nManagement de proximité par des pairs, qui favorise l'échange et un parcours de carrière adapté.\nMontée en expertise : plateforme d'e-learning, financement de certifications, outils de partage de connaissances.\nCooptation rémunérée jusqu'à 3 000 €.\nVie d'équipe : convention annuelle, salons, summer party, afterworks. Et aussi : mutuelle & transports pris en charge à 50 %, minimum 9 RTT/an, prime de vacances, Tickets Restaurant (9,50 €, pris en charge à 55 %), CSE dynamique.\nLes prochaines étapes\nPremier contact — un échange téléphonique sur vos aspirations et ce que nous pouvons vous offrir.\nRencontre — l'occasion d'explorer votre parcours.\nÉchange métier — une discussion avec un expert pour évaluer vos compétences et définir vos objectifs. Et si ça matche, on sera ravis de vous accueillir.",
+    "company_headquarters": "Asnières-sur-Seine, France",
+    "company_founded_year": "1991",
+    "company_industry": "Services d’assistance informatique",
+    "company_revenue": "Entre 100 et 500 millions de dollars US",
+    "company_size": "De 1 001 à 5 000 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Informatique",
+    "company_website": "https://www.smile.eu/",
+    "percentage_that_recommend_company_to_a friend": 0.55,
+    "percentage_that_approve_of_ceo": 0.68,
+    "company_ceo": "Marc Palazon",
+    "company_career_opportunities_rating": 3.3,
+    "company_comp_and_benefits_rating": 3,
+    "company_culture_and_values_rating": 3.4,
+    "company_senior_management_rating": 3.2,
+    "company_work/life_balance_rating": 3.7,
+    "reviews_by_same_job_cons": [
+      "harcelment moral du manager"
+    ],
+    "company_benefits_rating": 2.7,
+    "employee_benefit_reviews": [
+      "Tickets restaurant eden red 9 euros",
+      "Tickets restaurants passés à 9,5",
+      "Mutuelle correct\nCE très peu avantageux"
+    ],
+    "job_posting_id": "1010285472644",
+    "company_id": "1044716",
+    "pay_range_Employer_est": "3000 - 3000",
+    "pay_median_employer": 3000,
+    "pay_range_currency": "EUR",
+    "pay_type": "MONTHLY",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:18.410Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-devsecops-plateforme-data-hf-lyon-smile-JV_IC2864096_KO0,43_KE44,49.htm?jl=1010285472644",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/stage-ing%C3%A9nieur-rd-simulation-num%C3%A9rique-de-transformateur-de-tension-fh-ge-vernova-JV_IC2864096_KO0,71_KE72,82.htm?jl=1010308290507",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-GE-Vernova-EI_IE740889.16,26.htm",
+    "company_name": "GE Vernova",
+    "company_rating": 3.9,
+    "job_title": "Stage - Ingénieur R&D Simulation numérique de transformateur de tension F/H",
+    "job_location": "Villeurbanne",
+    "job_overview": "GE Vernova est une entreprise mondiale du secteur de l’énergie, organisée en trois segments : Power, Wind et Electrification. Fort de plus de 130 ans d'expérience dans la résolution des défis mondiaux, GE Vernova est idéalement positionnée pour jouer un rôle de leader dans la transition énergétique, en continuant à électrifier le monde tout en travaillant à sa décarbonation, avec plus de 70 000 employés répartis dans plus de 100 pays. Le segment Electrification de GE Vernova fournit des technologies et systèmes de réseau avancés, permettant la transmission et la distribution d'énergie depuis le point de génération jusqu'au point de consommation, et soutient une transition énergétique décarbonisée et sécurisée.\n\n\nSur son site industriel situé à Villeurbanne (France), conçoit, teste et fabrique des disjoncteurs haute tension destinés aux opérateurs de réseaux et industriels nationaux et internationaux.\nJob Description\nPrésentation du poste\nLe stage s’effectuera sur le site industriel de Villeurbanne qui fait partie de la ligne de produit HVS (High Voltage Switchgear) qui propose un ensemble de matériels permettant la mise sous ou hors tension des portions d'un réseau électrique tels que des disjoncteurs et sectionneurs hautes tensions. HVS comporte 12 unités en France, Allemagne, Italie, Suisse, USA, Brésil, Chine et Inde.\n\nIl portera sur la modélisation de transformateurs de mesure haute tension GIS (Gas Insulated Switchgear). Le stagiaire participera ainsi à la mise en place d’un modèle analytique (électrique et thermique) permettant de calculer l'échauffements d'un transformateur en fonctionnement.\n\nMissions\nLe sujet sera articulé autour de 4 axes principaux :\nEtat de l’art de la modélisation des échauffements de transformateur de mesure\nDéfinition des paramètres de calculs thermiques\nAnalyse du modèle et des résultats, présentation à l’équipe projet\nPropositions d’amélioration des performances thermiques\n\nSelon le profil, le sujet pourra aussi s’orienter sur des sujets annexes en relation avec les besoins du projet (traitement base de données, critères de design, calculs diélectriques)\n\nFormation\n\nEcole d’ingénieur 4 / 5ème année : Génie Electrique – Energétique – Mécanique\n\nConnaissances requises\nFrançais / Anglais : parlé et écrit – Curiosité, Esprit d’innovation et d’équipe, Adaptabilité\nConnaissances : Energétique – Mécanique des fluides – Thermodynamique – Mécanique\nCompétences : Simulation numérique par éléments/volumes finis – Programmation\nOutils appréciés : AMESIM – ANSYS – COMSOL – Python – #C\n\nDate de début du stage/alternance et durée\nDurée : 5-6 mois\nDate de démarrage : Début février 2027",
+    "company_headquarters": "Cambridge, États-Unis",
+    "company_founded_year": "1892",
+    "company_industry": "Énergie et infrastructures",
+    "company_revenue": "Plus de 10 milliards de dollars US",
+    "company_size": "Plus de 10 000 employés",
+    "company_type": "Entreprise cotée en bourse",
+    "company_sector": "Énergie et exploitation des ressources naturelles",
+    "company_website": "https://www.gevernova.com/",
+    "percentage_that_recommend_company_to_a friend": 0.75,
+    "percentage_that_approve_of_ceo": 0.84,
+    "company_ceo": "Scott Strazik",
+    "company_career_opportunities_rating": 3.6,
+    "company_comp_and_benefits_rating": 3.7,
+    "company_culture_and_values_rating": 3.9,
+    "company_senior_management_rating": 3.3,
+    "company_work/life_balance_rating": 3.8,
+    "reviews_by_same_job_pros": [
+      "Competitive salary"
+    ],
+    "reviews_by_same_job_cons": [
+      "Management mal ou pas réalisé",
+      "Low salary"
+    ],
+    "company_benefits_rating": 4.1,
+    "employee_benefit_reviews": [
+      "offre les benefices classiques aux employes: Cheques dejeune, places de cinema, cheques vacances, reduction activites sportives..",
+      "Bonne mutuelle\nTicket restaurant \nIntéressement ",
+      "Certains avantages peuvent se réduire au fil des années  "
+    ],
+    "job_posting_id": "1010308290507",
+    "company_id": "740889",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f741da08567ba76a4243bd9&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_7b0493c6&cb=1797166210559&jobListingId=1010308290507&jrtk=5-yul1-3-1k9nn87du22rmh00",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:18.984Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/stage-ing%C3%A9nieur-rd-simulation-num%C3%A9rique-de-transformateur-de-tension-fh-ge-vernova-JV_IC2864096_KO0,71_KE72,82.htm?jl=1010308290507",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-sre-hf-synapsys-sri-lanka-JV_IC2864777_KO0,16_KE17,35.htm?jl=1009449551878",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-SYNAPSYS-Sri-Lanka-EI_IE2038247.16,34.htm",
+    "company_name": "Synapsys",
+    "company_rating": 1.9,
+    "job_title": "Ingénieur SRE (H/F)",
+    "job_location": "Lyon",
+    "job_overview": "Description de l'entreprise\nEt si vous étiez notre futur Ingénieur SRE talentueux et motivé ?\nVous croyez que l'évolution et la curiosité sont les clés du succès, et que chaque défi est une opportunité d'apprendre et de grandir ? Alors nous partageons la même vision ! Pourquoi ne pas en discuter ensemble ?\n Pour commencer, qui-sommes-nous ?\nCréé en 2012, Synapsys est une société de conseil et d’expertise spécialisée dans la transformation des infrastructures IT. Notre mission ? Accompagner les plus grandes entreprises tout au long du cycle de vie de leurs projets de transformation numérique.\nNos domaines d’expertises sont :\nDigital Workplace\nCloud & DevOps\nCybersécurité\nTransformation des SI\nData & IA\n✨ Et les Squads dans tout ça ?\nSynapsys est organisé autour de communautés d’expertise que l’on appelle des “Squads” et dans lesquelles le partage et l’entraide sont de mise. En rejoignant votre Squad, vous rejoignez un collectif qui vous suivra tout au long de votre carrière et de vos missions.\nVous pourrez prendre part à la vie de la Squad : projets internes, animation d’ateliers et de conférences, contribution au business et au recrutement, rédaction de tribunes d’experts...\nDescription du poste\n‍‍ Vos responsabilités :\nEn tant qu’Ingénieur SRE, voici votre terrain de jeu :\nContribuer au maintien opérationnel, la configuration et la supervision des applications.\nParticiper à l’automatisation et l’optimisation des processus d’exploitation.\nAnalyser et résoudre les incidents de production en fournissant un support technique de niveau 2 et/ou 3.\nParticiper à la définition, le suivi et l’analyse des indicateurs de performance pour optimiser la qualité de fonctionnement des systèmes.\nParticiper à la mise en place d’outils d’observabilité pour surveiller les systèmes et analyser la performance.\nAssurer la veille technologique sur les outils et l’évolution des pratiques.\nMaîtrise des systèmes Linux/Unix, des outils de CI/CD (Jenkins, Bitbucket, Azure DevOps, GitHub), de conteneurisation (Docker, Kubernetes), des langages de script (Python, Bash) et des outils d’observabilité (Prometheus, Grafana, Dynatrace).\n\nInformations supplémentaires\n Last but not least, être un Rhino chez Synapsys Lyon c’est…\nUne entreprise à taille humaine soucieuse de la qualité de vie professionnelle des consultants : choix des missions, on-boarding sur mesure…\nUn suivi de carrière de proximité pour chaque consultant, avec le Chargé RH, le Manager et le Référent Technique.\nUn dispositif d’évolution des compétences porté par les Squads : formations, certifications, plateforme e-learning, coaching...\nDes missions variées à la pointe de la technologie, au sein d’environnements grands comptes stimulants.\nDes moments conviviaux inter-agences : soirées squads, meet-ups, ateliers squads, summer party…\nUne société engagée qui soutient les principes de Green IT et de sobriété numérique en interne et auprès de ses clients.\nChez Synapsys, nous célébrons la diversité et nous nous engageons à créer un environnement inclusif où chacun peut s'épanouir. Rejoignez-nous et apportez votre touche unique à notre équipe !\nSi vous avez des questions, n’hésitez pas à nous contacter ! Si non, vous n’avez plus qu’à postuler !",
+    "company_headquarters": "Rajagiriya, Sri Lanka",
+    "company_revenue": "Ne sait pas / non applicable",
+    "company_size": "De 51 à 200 employés",
+    "company_type": "Entreprise cotée en bourse",
+    "company_website": "https://www.synapsys.sg/",
+    "percentage_that_recommend_company_to_a friend": 0.09,
+    "company_career_opportunities_rating": 1.8,
+    "company_comp_and_benefits_rating": 1.4,
+    "company_culture_and_values_rating": 1.5,
+    "company_senior_management_rating": 1.5,
+    "company_work/life_balance_rating": 1.6,
+    "reviews_by_same_job_pros": [
+      "Team members were always willing to help each other, collaborate, and put in extra effort when needed."
+    ],
+    "reviews_by_same_job_cons": [
+      "A culture where employees are frequently criticised, blamed, or made responsible for issues beyond their control will eventually affect motivation, trust, productivity, and employee retention.",
+      "New project managers who attempted to introduce Agile methods or better planning were blocked, discouraged, and eventually resigned within their probation period.",
+      "Low Pay Per Month for Intern.",
+      "There was noticeable favoritism and office politics, particularly at middle"
+    ],
+    "company_benefits_rating": 0,
+    "job_posting_id": "1009449551878",
+    "company_id": "2038247",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:24.138Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-sre-hf-synapsys-sri-lanka-JV_IC2864777_KO0,16_KE17,35.htm?jl=1009449551878",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/data-engineer-fh-ciril-group-JV_IC2864096_KO0,16_KE17,28.htm?jl=1010345803504",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-Ciril-GROUP-EI_IE2267871.16,27.htm",
+    "company_name": "Ciril GROUP",
+    "company_rating": 4,
+    "job_title": "Data Engineer – F/H",
+    "job_location": "Villeurbanne",
+    "job_overview": "Ciril GROUP est un éditeur de logiciels et Hébergeur Cloud français reconnu pour ses solutions innovantes destinées aux acteurs publics et privés en France et à l’international.\nRejoignez une entreprise à taille humaine, engagée en RSE, avec une diversité de postes et une ambiance conviviale au quotidien !\nCiril GROUP Cloud opère ses propres datacenters pour l’hébergement de ses solutions et plus largement pour les acteurs publics et privés en France. Engagé depuis 2008 dans une démarche d’hébergement responsable, Ciril GROUP Cloud est reconnu comme un hébergeur Qualité de référence. Avec des dispositifs PRA/PCA natifs et des certifications de haut niveau (ISO 27001, HDS), nous garantissons sécurité, fiabilité et excellence pour l’hébergement de données, d’applications et d’infrastructures.\nRejoindre notre équipe, c'est contribuer à offrir à nos clients un hébergement cloud souverain fiable et sécurisé, au sein d'une entreprise leader dans son domaine.\nIntégré(e) au sein de l’équipe de Nathalie (Manager DSI Applicative), nous recherchons un profil capable d’intervenir sur toute la chaîne de valeur de la donnée :\ningestion transformation modélisation exposition visualisation\nVotre objectif est de transformer les données brutes en informations fiables et exploitables, afin de soutenir la prise de décision des équipes métiers.\nVous intervenez à la fois sur l’architecture et les pipelines de données, la modélisation et la structuration des données et la mise à disposition de tableaux de bord et indicateurs décisionnels.\nVous contribuez à la conception, la mise en place et l’exploitation de la plateforme de données de l’entreprise.\nDans le cadre de vos missions, vous devrez notamment :\n1. Participer à la conception de l’architecture dataContribuer à la définition et à l’évolution de l’architecture data (data warehouse, data lake).Participer au choix des technologies et des outils (ETL/ELT, stockage, orchestration).Définir les modèles de données adaptés aux besoins analytiques.Concevoir et maintenir des pipelines d’ingestion et de transformation de données (collecte, transformation, stockage).Automatiser les flux de données depuis différentes sources (bases de données, API, fichiers, outils métiers).Optimiser les performances des flux et des requêtes.Superviser et monitorer les pipelines de données.Garantir la qualité, la fiabilité et la cohérence des données.Mettre en place des mécanismes de contrôle et de validation des données.Documenter les architectures et procédures.\n2. Aide à la mise en œuvre d’un outil de BIParticiper à la sélection et à l’implémentation d’un outil de Business Intelligence.Animer des ateliers pour recueillir et analyser les besoins métiers.Collaborer avec les équipes métiers pour définir les indicateurs clés (KPI).Intégrer et modéliser les données dans l’outil.Administrer la plateforme BI et optimiser le modèle de données.Développer et maintenir des rapports et tableaux de bord pour le suivi de la performance.Assurer la cohérence et la fiabilité des métriques utilisées.Travailler en étroite collaboration avec les équipes Qualité, Data et métiers.Contribuer à l’amélioration continue de la qualité des données.Contribuer à la documentation et au partage de bonnes pratiques autour de la donnée (data engineering, BI et gouvernance).Réaliser de la veille technologique et être force de proposition.\nVous évoluerez dans un environnement agile, en interaction avec les équipes métiers et techniques.\nIssu(e) d’une formation supérieure en informatique ou en data (Bac+5), vous justifiez d’une expérience d’au moins 3 ans sur des problématiques liées à la gestion et à l’architecture des données.\nVos compétences :\nLangages : Python, Java, PowerShell\nBases de données et SGBD : PostgreSQL, Oracle\nConnaissance du concept d’ETL\nDataviz : Power BI, BusinessObjects, Qlik Sense\nData warehouse / stockage : BigQuery, Snowflake\nVersioning : Git\nSystèmes d’exploitation : OS Linux, Windows\nLa connaissance de plateforme docker est un plus (conteneurisation, consommation de ressources).\nUne expérience en modélisation d’architecture data ou urbanisation du SI (Modèle C1 à C4) serait particulièrement appréciée.\nAutonome, rigoureux(se) et doté(e) d’un bon sens du relationnel, vous aimez travailler en collaboration avec des équipes variées pour construire des solutions utiles et durables.\nVous serez également amené à utiliser des outils d'IA dans le respect du cadre réglementaire de Ciril GROUP.\n Rejoignez-nous pour un poste temps plein CDI à Villeurbanne !\n Rémunération selon profil.\n+ de raisons de nous rejoindre :\n✅Participation aux résultats, Intéressement, Prime Vacances (Convention collective Syntec) et Titres Restaurant\n✅12 RTT par an\n✅Charte de télétravail – 1 jour par semaine\n✅20€ nets /mois pour les cyclistes et covoitureurs (Forfait Mobilités Durables)\n✅CSE, Mutuelle et Prévoyance pour tous\n✅Démarche RSE engagée et durable : 9 collectifs participatifs mis en place sur base de volontariat\n✅Convivialité : Foot, pétanque, soirées gaming… entre collègues\nLe processus de recrutement\nUn premier contact RH pour faire le point sur votre profil\nL’entretien avec votre futur manager et un référent technique\nPassage d’un test technique sur place après l’entretien\nL’entretien final\nLa proposition d’embauche\nEt une intégration qui démarre dès votre acceptation ! L’équipe Recrutement s’engage à vous informer le plus rapidement possible du statut de votre candidature à chaque étape du processus",
+    "company_headquarters": "Villeurbanne, France",
+    "company_founded_year": "1978",
+    "company_industry": "Développement de logiciels",
+    "company_revenue": "Entre 25 et 100 millions de dollars US",
+    "company_size": "Entre 201 et 500 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Informatique",
+    "company_website": "https://www.cirilgroup.com/",
+    "percentage_that_recommend_company_to_a friend": 0.79,
+    "percentage_that_approve_of_ceo": 0.91,
+    "company_ceo": "Amaël GRIVEL",
+    "company_career_opportunities_rating": 4,
+    "company_comp_and_benefits_rating": 3.2,
+    "company_culture_and_values_rating": 4.1,
+    "company_senior_management_rating": 4,
+    "company_work/life_balance_rating": 4.3,
+    "reviews_by_same_job_pros": [
+      "Bonus de fin d'année non négligeable, flexibilité pour les parents et management humain"
+    ],
+    "company_benefits_rating": 3.9,
+    "employee_benefit_reviews": [
+      "Primes intéressement et de participation",
+      "direction sympathique et equipe sympathique",
+      "Chez Ciril Group, on ressent un vrai engagement RSE, avec notamment un partenariat avec l’ASVEL Féminin. Les salariés bénéficient d’une mutuelle de qualité, de la carte ticket restaurant Pluxee, et d’une prime de cooptation, ce qui rend l’ambiance conviviale et motivante."
+    ],
+    "job_posting_id": "1010345803504",
+    "company_id": "2267871",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:26.509Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/data-engineer-fh-ciril-group-JV_IC2864096_KO0,16_KE17,28.htm?jl=1010345803504",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/d%C3%A9veloppeur-chf-lr-technologies-groupe-JV_IC2864777_KO0,15_KE16,38.htm?jl=1010076258508",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-LR-Technologies-Groupe-EI_IE1550902.16,38.htm",
+    "company_name": "Groupe LR Technologies",
+    "company_rating": 3.7,
+    "job_title": "Développeur C++ H/F",
+    "job_location": "Lyon",
+    "job_overview": "Nous recherchons un développeur expérimenté C++ pour l’un de nos clients à Lyon, dans un environnement IoT, avec exposition à des projets d’inférence et d’IA.\nMISSIONS\nConcevoir et maintenir des composants bas niveau en C et applicatifs en C++\nGarantir performance, fiabilité et stabilité du produit\nDiagnostiquer et corriger des problèmes complexes\nParticiper à l’architecture et faire évoluer le code existant\nAméliorer les pratiques de développement (tests, CI, outils)\nAssurer l’interfaçage avec des modules (C++, Python, APIs, IPC)\nMaintenir un moteur d’inférence pour une plateforme IoT\nPROFIL\nVous justifiez d’une expérience significative en développement C++ ainsi que d’une bonne maîtrise des problématiques de performance.\nVous êtes à l’aise sur les sujets système et d’architecture.\nCapacité à travailler sur des projets liés à l’inférence ou aux concepts d’IA.\nDoté(e) d’un bon sens de l’écoute et de l’analyse, vous faites preuve d’initiative pour proposer des solutions pertinentes et innovantes, et appréciez le travail en équipe.",
+    "company_headquarters": "Versailles, France",
+    "company_founded_year": "2014",
+    "company_industry": "Conseil aux entreprises",
+    "company_revenue": "Ne sait pas / non applicable",
+    "company_size": "De 501 à 1 000 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Management et conseil aux entreprises",
+    "company_website": "http://www.lrtechnologies.fr/",
+    "percentage_that_recommend_company_to_a friend": 0.64,
+    "percentage_that_approve_of_ceo": 0,
+    "company_ceo": "Jacques GANEM",
+    "company_career_opportunities_rating": 3.6,
+    "company_comp_and_benefits_rating": 3.1,
+    "company_culture_and_values_rating": 3.6,
+    "company_senior_management_rating": 3.5,
+    "company_work/life_balance_rating": 4,
+    "reviews_by_same_job_cons": [
+      "En fin de mission, il est fréquent qu’une rupture conventionnelle soit proposée au motif qu’aucune nouvelle mission n’est disponible."
+    ],
+    "company_benefits_rating": 3.5,
+    "employee_benefit_reviews": [
+      "Evènements de l'entreprise, agences neuves",
+      "mutuelle, tickets restaus, CSE pas top",
+      "Pas la meilleure des mutuelles, prime de participation et intéressement faible voire inexistante certaines années et encore moins de CE"
+    ],
+    "job_posting_id": "1010076258508",
+    "company_id": "1550902",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f74312c9a13e491a6654fb7&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_c354d294&cb=1797166215570&jobListingId=1010076258508&jrtk=5-yul1-3-1k9nn8ca8294vn00",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:31.767Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/d%C3%A9veloppeur-chf-lr-technologies-groupe-JV_IC2864777_KO0,15_KE16,38.htm?jl=1010076258508",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/data-engineer-hf-lyon-smile-JV_IC2864096_KO0,21_KE22,27.htm?jl=1010329091040",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-Smile-EI_IE1044716.16,21.htm",
+    "company_name": "Smile Group",
+    "company_rating": 3.3,
+    "job_title": "DATA Engineer H/F - Lyon",
+    "job_location": "Villeurbanne",
+    "job_overview": "La data chez Smile, ce n’est pas un buzzword, c’est une pratique : des plateformes ouvertes, performantes et durables, pensées pour passer à l’échelle. On bâtit sur des fondations solides, avec une vraie exigence d’industrialisation, pour des acteurs majeurs du secteur public et de l’énergie. 1 500 experts à travers l’Europe, et une R&D active sur les sujets data et IA.\nLa mission\nIntégré(e) à un projet d’envergure dans le secteur public ou l’énergie, vous construisez les fondations data, de l’ingestion à la mise à disposition. Votre rôle se joue en trois temps.\nConcevoir et construire\nVous concevez et développez les pipelines de données (ETL/ELT) — c’est vous qui posez la tuyauterie sur laquelle tout repose.\nVous mettez en place les solutions de stockage et de traitement (data warehouses, data lakes).\nVous maintenez et optimisez l’infrastructure de données dans la durée.\nIndustrialiser et automatiser\nVous automatisez les processus de gestion des données pour gagner en fiabilité et en vitesse.\nVous garantissez la qualité et la disponibilité de la donnée pour l’analytique et l’IA.\nVous outillez et documentez pour rendre la plateforme exploitable et fiable dans le temps.\nCollaborer et faire progresser\nVous collaborez avec les équipes de data science et d’analyse pour fiabiliser les cas d’usage.\nVous dialoguez avec le métier et vulgarisez quand il le faut.\nVous restez en veille sur les outils et technologies de données.\nSmile s’engage pour un environnement où la diversité est une force et l’inclusion un pilier. Chaque talent est reconnu, respecté et encouragé à aller plus loin.\nVotre environnement technique\nFlux & ingestion : Apache NiFi, dbt, Azure Data Factory, Snowpipe\nCalcul & Big Data : Apache Spark (Python/Scala), Databricks, Snowflake\nCloud & Infra : GCP (BigQuery, Cloud Storage), Azure (Synapse, Fabric), Kubernetes, Docker\nOrchestration & DevOps : Airflow (Cloud Composer), Git, CI/CD\nRecherche & visualisation : Elasticsearch, Kibana, Solr, Power BI, QlikSense\nVotre profil\nVous avez 5 ans ou plus d’expérience en développement et une bonne maîtrise de la data. On parie que vous cochez aussi ces cases :\nUn vrai souci du détail, au service de la qualité et de la fiabilité des données.\nLe goût de résoudre les problèmes complexes d’infrastructure de données.\nDe l’autonomie et le sens de l’initiative.\nUne veille active sur les nouvelles technologies et solutions de données.\nUne bonne capacité d’adaptation aux évolutions techniques rapides.\nUne communication efficace avec les équipes data et métier.\nAnglais professionnel (un vrai plus sur nos projets internationaux).\nVotre future Agence\nAvec plus de 100 passionnés, l’agence de Lyon est un véritable terrain de jeu pour les experts et les curieux qui veulent progresser et innover.\nPourquoi Smile\nManagement de proximité par des pairs, qui favorise l’échange et un parcours de carrière adapté.\nMontée en expertise : plateforme d’e-learning, financement de certifications, outils de partage de connaissances.\nCooptation rémunérée jusqu’à 3 000 €.\nVie d’équipe : convention annuelle, salons, summer party, afterworks.\nEt aussi : mutuelle & transports pris en charge à 50 %, minimum 9 RTT/an, prime de vacances, Tickets Restaurant (9,50 €, pris en charge à 55 %), CSE dynamique.\nLes prochaines étapes\nPremier contact — un échange téléphonique sur vos aspirations et ce que nous pouvons vous offrir.\nRencontre — l’occasion d’explorer votre parcours.\nÉchange métier — une discussion avec un expert pour évaluer vos compétences et définir vos objectifs.\nEt si ça matche, on sera ravis de vous accueillir.",
+    "company_headquarters": "Asnières-sur-Seine, France",
+    "company_founded_year": "1991",
+    "company_industry": "Services d’assistance informatique",
+    "company_revenue": "Entre 100 et 500 millions de dollars US",
+    "company_size": "De 1 001 à 5 000 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Informatique",
+    "company_website": "https://www.smile.eu/",
+    "percentage_that_recommend_company_to_a friend": 0.55,
+    "percentage_that_approve_of_ceo": 0.68,
+    "company_ceo": "Marc Palazon",
+    "company_career_opportunities_rating": 3.3,
+    "company_comp_and_benefits_rating": 3,
+    "company_culture_and_values_rating": 3.4,
+    "company_senior_management_rating": 3.2,
+    "company_work/life_balance_rating": 3.7,
+    "reviews_by_same_job_cons": [
+      "harcelment moral du manager"
+    ],
+    "company_benefits_rating": 2.7,
+    "employee_benefit_reviews": [
+      "Tickets restaurant eden red 9 euros",
+      "Tickets restaurants passés à 9,5",
+      "Mutuelle correct\nCE très peu avantageux"
+    ],
+    "job_posting_id": "1010329091040",
+    "company_id": "1044716",
+    "pay_range_Employer_est": "3000 - 3000",
+    "pay_median_employer": 3000,
+    "pay_range_currency": "EUR",
+    "pay_type": "MONTHLY",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:34.799Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/data-engineer-hf-lyon-smile-JV_IC2864096_KO0,21_KE22,27.htm?jl=1010329091040",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-en-intelligence-artificielle-hf-infologic-engineering-JV_IC2864777_KO0,41_KE42,63.htm?jl=1009791856548",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-INFOLOGIC-ENGINEERING-EI_IE1131841.16,37.htm",
+    "company_name": "Infologic",
+    "company_rating": 3.1,
+    "job_title": "Ingénieur en Intelligence artificielle (H/F)",
+    "job_location": "Lyon",
+    "job_overview": "Type de poste : CDI, temps plein - Lyon (69)\nJE POSTULE À L'OFFRE\nPOSTE ET MISSIONS\nContexte du poste\nNous recherchons plusieurs Ingénieurs en Intelligence Artificielle.\nSous la supervision de notre responsable R&D, votre mission principale sera de concevoir, expérimenter et implémenter des solutions d’Intelligence Artificielle dans le but d’améliorer la couverture fonctionnelle des produits et services de l’entreprise.\nLieux et type de contrat\nPlusieurs postes en CDI sont à pourvoir à Lyon, dans le 7ième arrondissement, à mi-chemin entre la gare Part Dieu et la gare Jean Macé, dans un environnement calme et végétalisé.\nMissions principales\n Développer et entraîner des modèles IA en réponse à des besoins identifiés (NLP, prévision, classification, etc.)\n Intégrer les modèles dans l’offre de l’entreprise\n Collaborer avec les différents services de l’entreprise pour mettre au point, déployer, superviser et maintenir les modèles\n Participer à la veille technologique en Intelligence Artificielle\n Participer à la mise en œuvre de POC et prototypes et à leur évaluation\n Contribuer à la rédaction de la documentation et à la formation\nProfil recherché\nVous avez obtenu d’excellents résultats académiques au sein d’une université prestigieuse ou d’une école d’ingénieurs reconnue par la CTI.\nVous avez une première expérience en Intelligence Artificielle, éventuellement sous la forme d’un stage de fin d’études ou d’une alternance. Vous avez de solides connaissances en machine learning, deep learning, NLP, bases de données, analyse et visualisation de données.\nVous avez déjà entraîné et évalué des modèles IA. Vous avez utilisé plusieurs des technologies suivantes : Python, Java, SQL, REST, clickhouse, MLOps.\nContact\nCandidature (CV + LM) à envoyer à : recrutement@example.com",
+    "company_headquarters": "Bourg, France",
+    "company_revenue": "Entre 5 et 25 millions de dollars US",
+    "company_size": "De 51 à 200 employés",
+    "company_type": "Inconnu",
+    "company_website": "https://www.infologic-copilote.fr/",
+    "percentage_that_recommend_company_to_a friend": 0.43,
+    "percentage_that_approve_of_ceo": 0.39,
+    "company_ceo": "Ryan Smith",
+    "company_career_opportunities_rating": 2.5,
+    "company_comp_and_benefits_rating": 3.5,
+    "company_culture_and_values_rating": 2.9,
+    "company_senior_management_rating": 2.2,
+    "company_work/life_balance_rating": 2.9,
+    "reviews_by_same_job_pros": [
+      "Great experience working here, seniors are friendly"
+    ],
+    "reviews_by_same_job_cons": [
+      "Les managers ne managent rien puisque le patron décide de tout"
+    ],
+    "company_benefits_rating": 3.3,
+    "employee_benefit_reviews": [
+      "Ticket resto, télétravail, chèques vacances.",
+      "la priorité : sortir vite un logiciel de piètre qualité\r\nmais les clients sont satisfaits par cela",
+      "Peu d'avantages, hormis les offres des clients (agroalimentaires), tickets restaurants et chèques cadeaux en fin d'année."
+    ],
+    "job_posting_id": "1009791856548",
+    "company_id": "1131841",
+    "job_application_link": "https://www.glassdoor.com/partner/jobListing.htm?pos=101&ao=1136043&s=344&guid=000001a26f7468cfa60427b47fbb5bdc&src=GD_JOB_VIEW&t=NS&vt=w&cs=1_31225fad&cb=1797166229839&jobListingId=1009791856548&jrtk=5-yul1-3-1k9nn8q7n21jql00",
+    "pay_range_currency": "EUR",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:50:42.961Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-en-intelligence-artificielle-hf-infologic-engineering-JV_IC2864777_KO0,41_KE42,63.htm?jl=1009791856548",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  },
+  {
+    "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-e-en-math%C3%A9matiques-appliqu%C3%A9es-et-mod%C3%A9lisation-pour-des-probl%C3%A8mes-multiphysiques-fh-framatome-JV_IC2864777_KO0,92_KE93,102.htm?jl=1010339857963",
+    "company_url_overview": "https://www.glassdoor.fr/Pr%C3%A9sentation/Travailler-chez-Framatome-EI_IE2113322.16,25.htm",
+    "company_name": "Framatome",
+    "company_rating": 4,
+    "job_title": "Ingénieur.e en mathématiques appliquées et modélisation pour des problèmes multiphysiques F/H",
+    "job_location": "Lyon",
+    "job_overview": "Description du poste\nMétier\nTA - DESIGN & ENGINEERING - TAH - Conception du cœur et conduite de réacteur\n\nIntitulé du poste\nIngénieur.e en mathématiques appliquées et modélisation pour des problèmes multiphysiques F/H\n\nContrat\nCDI\nDescription de la BU\ndti\nDescription de la mission\nVous serez intégré.e au département en charge du développement et de la validation physique de codes et méthodes, où vous travaillerez sous la supervision du responsable du challenge, en interaction forte avec les sections du Département.\n\nLe poste est créé dans le cadre de travaux portant sur la mise au point de modèles multi-échelle et multi-physiques pour la simulation de transitoires fortement couplés en réacteurs nucléaires. L’objectif est de développer les briques d’un solveur multiphysique monolithique permettant de tester les hypothèses de couplages. Appliquée tout d’abord aux réacteurs à eau légère, cette future plateforme numérique pourra s’enrichir de cas plus larges permettant de traiter également les réacteurs avancés, à la fois en situation stationnaire mais aussi en situation transitoire.\nLes systèmes d’équations à implémenter étant fortement non linéaires, une étude importante d’analyse préliminaire des EDP associées et de leurs propretés mathématiques (incluant analyse de convergence et stabilité des algorithmes) devra être faite afin de statuer sur les méthodes les plus adéquates pour leur résolution.\nL’objectif est de mettre en place les approches numériques les plus génériques et les plus exhaustives possible et de tester l’impact des hypothèses de couplages entre les différentes physiques impliquées, en fonction des transitoires qui seront étudiés.\nLa mise en place de modèles couplés est une avancée significative dans la compréhension des phénomènes et l’identification de solutions futures (métamodèles à partir d’approches IA/ML) pour leur implémentation dans les codes industriels. Ces travaux s’articulent entre fondements mathématiques et algorithmique, dans un domaine de pointe de l’optimisation pour l’ingénierie.\nPoste au sein d'un établissement soumis à enquête administrative.\nProfil\nVous êtes titulaire d’un doctorat dans les disciplines \"Mathématiques\" (Section CNU 25) ou \"Mathématiques appliquées et applications des mathématiques\" (Section CNU 26) ou d’un PhD d’une institution étrangère dans les disciplines équivalentes.\nVos travaux ont porté sur les domaines de l’analyse, des équations aux dérivées partielles, de l’analyse numérique, du calcul scientifique, du contrôle et de l’optimisation.\nVous maitrisez les méthodes des éléments finis et certains logiciels associés (FreeFEM, FEniCS).\nVous êtes à l’aise avec les langages de programmation (python, C++,..).\nVous êtes en particulier doté·e des qualités relationnelles indispensables au travail en équipe pluridisciplinaire.\nVous êtes curieux·euse, créatif·ve, dynamique, impliqué·e, et doté·e d’un bon esprit pragmatique et de synthèse.\nLocalisation du poste\nFrance, Auvergne-Rhône-Alpes, Lyon\n\nSite\nLyon\n\nDéplacements\nOccasionnels\n\nBU\nDTI - Direction Technique et Ingénierie\nCritères candidat\nNiveau d'études min. requis\nDoctorat\n\nNiveau d'expérience min. requis\nDébutant\n\nNiveau d'emploi\nCadre\n\nLangues\nFrançais (Courant)\nAnglais (Opérationnel)\n\nInformations additionnelles\nPoste soumis à enquête administrative\nOui\nPoste soumis à autorisation au titre du contrôle des exportations\nNon\nInformations générales\nEntité légale\nChez Framatome, filiale d'EDF, nous concevons et fournissons des équipements, des services, du combustible, et des systèmes de contrôle-commande pour les centrales nucléaires du monde entier.\n\n\nNos 20 000 collaborateurs permettent chaque jour à nos clients de produire un mix énergétique bas-carbone toujours plus propre, plus sûr et plus économique.\n\n\nNos équipes développent également des solutions pour les secteurs de la défense, de la médecine nucléaire et du spatial.\n\n\nImplantée dans une vingtaine de pays, Framatome rassemble les expertises d'hommes et de femmes passionnés et convaincus que le nucléaire est une énergie d'avenir.\n\n\nEntreprise responsable, nous développons des actions pour former et accompagner les premières expériences professionnelles (label Happy Trainees), intégrer tous les talents, dont les personnes en situation de handicap, œuvrer pour l'égalité professionnelle et la mixité de nos métiers (94/100 à l'index de l'égalité hommes-femmes) et concilier les temps de vie.\n\nPour suivre notre actualité, retrouvez-nous sur www.framatome.com, LinkedIn, Instagram et X.\n\nRéférence\n2026-28453\n\nDate de parution\n09/12/2026",
+    "company_headquarters": "Courbevoie, France",
+    "company_industry": "Énergie et infrastructures",
+    "company_revenue": "Entre 1 et 5 millions de dollars US",
+    "company_size": "Plus de 10 000 employés",
+    "company_type": "Entreprise non cotée en bourse",
+    "company_sector": "Énergie et exploitation des ressources naturelles",
+    "company_website": "https://www.framatome.com/",
+    "percentage_that_recommend_company_to_a friend": 0.75,
+    "percentage_that_approve_of_ceo": 0.87,
+    "company_ceo": "Grégoire Ponchon",
+    "company_career_opportunities_rating": 3.7,
+    "company_comp_and_benefits_rating": 4,
+    "company_culture_and_values_rating": 3.7,
+    "company_senior_management_rating": 3.4,
+    "company_work/life_balance_rating": 4,
+    "reviews_by_same_job_pros": [
+      "Bon management",
+      "Great benefits and good work enviroment",
+      "The pay is good if you keep up with your tasks and projects.",
+      "good work life balance",
+      "Good benefits and good culture"
+    ],
+    "reviews_by_same_job_cons": [
+      "Management is out of touch",
+      "Great People Low Pay",
+      "Work life balance is lacking.",
+      "Salaire, évolution de carriere, culture."
+    ],
+    "company_benefits_rating": 4.3,
+    "employee_benefit_reviews": [
+      "cse / salle de sport / restaurant d'entreprise",
+      "PEG, PERCO, bon CSE (chèques vacances, sport,...)",
+      "La mutuelle est très intéressante"
+    ],
+    "job_posting_id": "1010339857963",
+    "company_id": "2113322",
+    "pay_range_Employer_est": "42500 - 46000",
+    "pay_median_employer": 44250,
+    "pay_range_currency": "EUR",
+    "pay_type": "ANNUAL",
+    "discovery_input": {
+      "location": "Lyon",
+      "keyword": "développeur python",
+      "country": "FR",
+      "date_posted": ""
+    },
+    "timestamp": "2026-12-13T12:51:46.313Z",
+    "input": {
+      "url": "https://www.glassdoor.fr/job-listing/ing%C3%A9nieur-e-en-math%C3%A9matiques-appliqu%C3%A9es-et-mod%C3%A9lisation-pour-des-probl%C3%A8mes-multiphysiques-fh-framatome-JV_IC2864777_KO0,92_KE93,102.htm?jl=1010339857963",
+      "discovery_input": {
+        "location": "Lyon",
+        "keyword": "développeur python",
+        "country": "FR"
+      }
+    }
+  }
+]

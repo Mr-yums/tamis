@@ -1,0 +1,136 @@
+/* Tamis — THÈME : le seul fichier à modifier pour changer l'apparence.
+ *
+ * Toutes les couleurs, rayons, ombres et polices de l'interface sont ici, en variables CSS.
+ * Les autres fichiers de web/css/ ne contiennent aucune couleur en dur : ils lisent ces variables.
+ * Le test `theme_centralise` (crates/tamis/tests/) refuse une couleur, une ombre colorée ou une police
+ * écrite ailleurs que dans ce fichier.
+ *
+ * Deux blocs :
+ *   :root                  → thème clair (et valeurs communes aux deux thèmes) ;
+ *   [data-theme="sombre"]  → ce qui change en thème sombre (le reste est hérité du bloc clair).
+ *
+ * Pour un nouveau jeu de couleurs : change surtout --accent, --accent-fin, --accent-doux, --accent-2,
+ * --marque et --marque-fin (clair ET sombre). Garde un contraste lisible entre --texte et --surface,
+ * et entre --sur-accent et --accent (texte blanc sur bouton coloré).
+ */
+:root {
+  /* — Fonds et surfaces — */
+  --fond: #f4f3ef;                         /* fond de page */
+  --fond-degrade: radial-gradient(1200px 600px at 10% -10%, #e9e7ff 0%, transparent 60%),
+                  radial-gradient(900px 500px at 100% 0%, #dff6f1 0%, transparent 55%);
+  --surface: #ffffff;                      /* cartes, tuiles, panneaux */
+  --surface-2: #f8f7f4;                    /* surface en retrait (champs, puces) */
+  --bord: #e7e4dd;                         /* filets et bordures */
+
+  /* — Texte — */
+  --texte: #1c2330;                        /* texte principal */
+  --texte-2: #5d6676;                      /* texte secondaire */
+  --texte-3: #8b93a1;                      /* texte discret (aides, dates) */
+
+  /* — Couleur d'accent (boutons, liens, sélection) — */
+  --accent: #5b57e8;                       /* couleur principale */
+  --accent-fin: #7c5cf0;                   /* fin du dégradé des boutons principaux */
+  --accent-doux: #ecebff;                  /* fond léger teinté d'accent */
+  --accent-2: #22b8a6;                     /* seconde couleur (jauges, dégradés, fin du bouton de succès) */
+  --succes-debut: #16a36a;                 /* début du dégradé du bouton de succès */
+  --sur-accent: #fff;                      /* texte posé sur un fond coloré */
+  --sur-accent-doux: rgba(255, 255, 255, .85);
+  --reflet: rgba(255, 255, 255, .12);      /* disque clair décoratif de la tuile principale */
+  --anneau-sur-accent: rgba(255, 255, 255, .9);
+
+  /* — Couleur de marque (identique dans les deux thèmes : tuile principale, logo) — */
+  --marque: #5b57e8;
+  --marque-fin: #7c5cf0;
+  --marque-ombre: rgba(91, 87, 232, .35);
+  --logo-debut: #6d5cf6;                   /* dégradé du logo dans l'en-tête (favicon.svg : à part) */
+  --logo-fin: #14c9b4;
+
+  /* — États d'une exigence : rempli / manque / à vérifier — */
+  --ok: #138a4b;      --ok-fond: #dcf5e6;
+  --manque: #c8254d;  --manque-fond: #ffe3e9;
+  --doute: #b26205;   --doute-fond: #fff0d6;
+
+  /* — Colonnes du tableau (liseré de chaque colonne) — */
+  --colonne-a-lire: #8b93a1;
+  --colonne-gardees: #10b981;
+  --colonne-brouillon: #6d6af5;
+  --colonne-envoyee: #0ea5e9;
+  --colonne-ecartees: #c4c9d2;
+
+  /* — Voiles derrière les fenêtres (tiroir, éditeur, confirmation) — */
+  --voile-tiroir: rgba(12, 16, 24, .38);
+  --voile-editeur: rgba(12, 16, 24, .62);
+  --voile-confirmation: rgba(12, 16, 24, .45);
+
+  /* — Feuille de papier (CV, lettre) : toujours claire, même en thème sombre — */
+  --papier: #fffefb;                       /* feuille de la vue Documents et des miniatures */
+  --papier-fondu: rgba(255, 254, 251, 0);  /* bas des miniatures (même teinte, transparente) */
+  --papier-editeur: #fffefb;               /* feuille de l'éditeur pleine page */
+  --papier-impression: #fff;
+  --encre: #1c2330;                        /* texte sur la feuille */
+  --encre-titre: #5b57e8;                  /* titres de section sur la feuille */
+  --encre-titre-relief: #4a46d6;           /* titres dans l'éditeur (mode Texte) */
+  --encre-filet: #e7e4dd;
+  --encre-puce: #8b93a1;
+  --encre-marque: #9a9fb0;                 /* signes Markdown (#, -, **) dans l'éditeur */
+  --encre-gras: #0f6b3a;
+  --encre-gras-fond: rgba(19, 138, 75, .08);
+  --encre-souligne: rgba(91, 87, 232, .35);
+  --encre-curseur: #5b57e8;
+  --encre-selection: rgba(91, 87, 232, .28);
+  --diff-ajout: #138a4b;      --diff-ajout-fond: #dcf5e6;
+  --diff-retouche: #5b57e8;
+  --diff-retrait: #c8254d;    --diff-retrait-fond: #ffe3e9;   --diff-retiree-fond: #fff1f4;
+
+  /* — Ombres — */
+  --ombre: 0 1px 2px rgba(20, 24, 40, .06), 0 8px 24px rgba(20, 24, 40, .06);
+  --ombre-forte: 0 20px 60px rgba(20, 24, 40, .18);
+  --ombre-carte: 0 1px 2px rgba(20, 24, 40, .05);
+  --ombre-accent: 0 6px 18px rgba(91, 87, 232, .35);       /* bouton principal */
+  --ombre-navigation: 0 4px 14px rgba(91, 87, 232, .3);    /* onglet actif */
+  --ombre-pastille: 0 8px 18px rgba(91, 87, 232, .28);     /* icônes des cartes Réglages */
+  --ombre-logo: drop-shadow(0 6px 14px var(--marque-ombre));
+  --ombre-papier: 0 1px 2px rgba(20, 24, 40, .1), 0 24px 70px rgba(10, 12, 20, .35);
+  --ombre-papier-loin: 0 24px 70px rgba(10, 12, 20, .35);
+  --ombre-feuille: 0 1px 2px rgba(20, 24, 40, .08), 0 18px 50px rgba(20, 24, 40, .12);
+
+  /* — Rayons (arrondis) — */
+  --rayon: 16px;                           /* tuiles, cartes principales */
+  --rayon-petit: 10px;
+  --rayon-grand: 20px;                     /* cartes de Réglages, aperçu */
+  --rayon-dialogue: 18px;
+  --rayon-bloc: 14px;                      /* cartes d'offre, blocs */
+  --rayon-champ: 12px;                     /* champs de saisie, encadrés */
+  --rayon-code: 8px;
+  --rayon-etiquette: 6px;                  /* petites étiquettes, feuille de papier */
+  --rayon-pilule: 999px;                   /* boutons, badges, puces */
+
+  /* — Polices — */
+  --police: "Inter", "SF Pro Text", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --police-page: "Charter", "Iowan Old Style", Georgia, serif;   /* CV et lettres */
+  --police-code: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+
+  color-scheme: light;
+}
+
+[data-theme="sombre"] {
+  --fond: #0c1018;
+  --fond-degrade: radial-gradient(1200px 600px at 10% -10%, rgba(91, 87, 232, .22) 0%, transparent 60%),
+                  radial-gradient(900px 500px at 100% 0%, rgba(34, 184, 166, .14) 0%, transparent 55%);
+  --surface: #151b26;
+  --surface-2: #1a2130;
+  --bord: #263043;
+  --texte: #e8ebf2;
+  --texte-2: #a3adbf;
+  --texte-3: #6f7a8e;
+  --accent: #8f8cff;
+  --accent-doux: rgba(143, 140, 255, .16);
+  --ok: #4ade80;      --ok-fond: rgba(74, 222, 128, .14);
+  --manque: #fb7192;  --manque-fond: rgba(251, 113, 146, .14);
+  --doute: #fbbf24;   --doute-fond: rgba(251, 191, 36, .14);
+  --voile-editeur: rgba(4, 6, 10, .78);
+  --papier-editeur: #f3f1ea;
+  --ombre: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+  --ombre-forte: 0 20px 60px rgba(0, 0, 0, .5);
+  color-scheme: dark;
+}

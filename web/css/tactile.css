@@ -1,0 +1,67 @@
+/* Écrans étroits et tactiles : en-tête sur deux lignes, panneaux plein écran, cibles de 44 px.
+   Chargé en dernier : il ne fait qu'ajuster les autres feuilles. */
+
+/* Téléphone et petite tablette : marque + actions en haut, navigation pleine largeur dessous. */
+@media (max-width: 640px) {
+  .entete { grid-template-columns: minmax(0, 1fr) auto; row-gap: 10px; padding: 10px 14px; }
+  .navigation { grid-column: 1 / -1; grid-row: 2; justify-self: stretch; justify-content: space-between; }
+  .nav-lien { flex: 1; justify-content: center; }
+  .nav-libelle { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+  .actions { gap: 8px; }
+  .marque { gap: 10px; }
+  .logo { width: 38px; height: 38px; }
+  main { padding: 6px 14px 40px; }
+  .page-tete { margin: 6px 0 16px; }
+  .page-tete h2 { font-size: 24px; }
+
+  /* Panneaux latéraux : plein écran, en-tête collant avec le bouton fermer à portée de pouce. */
+  .tiroir-panneau, .tiroir-panneau.etroit { width: 100vw; border-left: 0; }
+  .detail-tete { padding: 14px 16px 12px; }
+  .detail-tete h2 { font-size: 19px; }
+  .detail-corps { padding: 16px; }
+  .onglets { overflow-x: auto; scrollbar-width: none; }
+  .onglet { white-space: nowrap; }
+
+  .bandeau-doux { flex-wrap: wrap; gap: 12px; padding: 14px; }
+  .bandeau-doux .texte { flex: 1 1 calc(100% - 110px); }
+  .bandeau-doux .bouton { order: 3; flex: 1 1 100%; justify-content: center; }
+  .confirmation .pied { flex-direction: column-reverse; }
+  .confirmation .pied .bouton { justify-content: center; }
+}
+@media (max-width: 480px) {
+  .marque h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .actions { gap: 6px; }
+}
+@media (max-width: 420px) { .compteurs { grid-template-columns: 1fr; } }
+
+/* Cibles tactiles : 44 px minimum dès que l'écran est étroit ou le pointeur imprécis. */
+@media (max-width: 760px), (pointer: coarse) {
+  .bouton, .nav-lien, .onglet, .segment button, .puce-choix, a.puce, .source,
+  .champ input, .champ select, .outils-docs input, .outils-docs select, .enregistrer input { min-height: 44px; }
+  .bouton.rond, .fermer, .retirer, .fermer-bandeau, .pastille, #bouton-profil { min-width: 44px; min-height: 44px; }
+  .pastille { width: 44px; height: 44px; }
+  .bouton.petit { padding: 10px 14px; }
+  .fermer-bandeau, .retirer { display: inline-grid; place-items: center; }
+  .nav-lien { min-width: 44px; justify-content: center; }
+  .recherches .charger, .lien, .marque-retrait { min-height: 44px; }
+  .lien { display: inline-flex; align-items: center; flex-wrap: wrap; }
+  /* Liens dans le texte : zone tactile agrandie sans décaler les lignes. */
+  .aide a, .etapes a, .note-test a { display: inline-block; padding: 15px 4px; margin: -15px -4px; }
+}
+
+/* Fiche d'offre sur téléphone : verdict au-dessus du texte, coche alignée sur le libellé. */
+@media (max-width: 640px) {
+  .bandeau { grid-template-columns: 1fr; }
+  .bandeau .grand-verdict { grid-row: auto; justify-self: start; }
+  .exigence { position: relative; }
+  .exigence .symbole { position: absolute; top: 12px; right: 12px; }
+  .exigence .symbole .badge { width: 32px; height: 32px; }
+  .exigence > div:first-child { padding-right: 44px; }
+  .exigence.sans-cv > div:first-child { padding-right: 0; }
+  .bandeau.regles.sans-cv { grid-template-columns: 1fr; }
+  .exigence > div:nth-child(3) > .libelle { display: none; }
+  .exigence > div:nth-child(3)::before {
+    content: "Dans ton CV"; display: block; margin-bottom: 4px;
+    font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--texte-3);
+  }
+}

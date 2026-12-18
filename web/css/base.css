@@ -1,0 +1,91 @@
+/* Tamis — fondations : typographie, boutons, badges. */
+/* Couleurs, rayons, ombres et polices : web/css/theme.css (seul fichier du thème). */
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+/* Barre de défilement réservée : la mise en page ne saute pas d'une vue à l'autre. Page verrouillée
+   (tiroir, éditeur, confirmation) : la gouttière est rendue au fond atténué (sinon une bande claire reste
+   à droite, hors du voile) et remplacée par une marge de même largeur, mesurée à l'ouverture. */
+html { scrollbar-gutter: stable; }
+html.verrou-defilement { overflow: hidden; scrollbar-gutter: auto; padding-right: var(--largeur-barre, 0px); }
+/* Zones défilantes internes : en butée, la molette ne passe pas à la page. */
+textarea, .journal, .liste-docs, dialog { overscroll-behavior: contain; }
+body {
+  font-family: var(--police);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--texte);
+  background: var(--fond-degrade), var(--fond);
+  background-attachment: fixed;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color .3s, color .3s;
+}
+main { max-width: 1480px; margin: 0 auto; padding: 8px 28px 60px; }
+h1, h2, h3 { margin: 0; letter-spacing: -.01em; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font: inherit; }
+
+.bouton {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid var(--bord); background: var(--surface); color: var(--texte);
+  padding: 9px 16px; border-radius: var(--rayon-pilule); cursor: pointer; font-weight: 600; font-size: 14px;
+  transition: transform .12s, box-shadow .2s, background .2s, border-color .2s;
+}
+.bouton:hover { transform: translateY(-1px); box-shadow: var(--ombre); }
+.bouton:active { transform: translateY(0); }
+.bouton:disabled { opacity: .55; cursor: wait; transform: none; }
+.bouton.principal {
+  background: linear-gradient(135deg, var(--accent), var(--accent-fin));
+  color: var(--sur-accent); border-color: transparent;
+  box-shadow: var(--ombre-accent);
+}
+.bouton.vert { background: linear-gradient(135deg, var(--succes-debut), var(--accent-2)); color: var(--sur-accent); border-color: transparent; }
+.bouton.fantome { background: transparent; }
+.bouton.rond { width: 40px; height: 40px; padding: 0; justify-content: center; font-size: 18px; }
+.bouton.petit { padding: 6px 12px; font-size: 13px; }
+.icone { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+[data-theme="clair"] .soleil, [data-theme="sombre"] .lune { display: none; }
+.bouton:disabled .icone { animation: tourne 1s linear infinite; }
+@keyframes tourne { to { transform: rotate(360deg); } }
+
+.badge {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  min-width: 26px; height: 24px; padding: 0 8px; border-radius: var(--rayon-pilule);
+  font-size: 12.5px; font-weight: 700; white-space: nowrap;
+}
+.badge .icone { width: 12px; height: 12px; stroke-width: 2.6; flex: none; }
+.symbole .badge .icone { width: 20px; height: 20px; margin: 0; }
+.tuile-titre .icone { width: 16px; height: 16px; opacity: .8; }
+.badge.ok { color: var(--ok); background: var(--ok-fond); }
+.badge.manque { color: var(--manque); background: var(--manque-fond); }
+.badge.doute { color: var(--doute); background: var(--doute-fond); }
+.badge.neutre { color: var(--texte-2); background: var(--surface-2); border: 1px solid var(--bord); }
+.badge.accent { color: var(--accent); background: var(--accent-doux); }
+
+.puce {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: var(--rayon-pilule);
+  font-size: 12.5px; background: var(--surface-2); border: 1px solid var(--bord); color: var(--texte-2);
+}
+
+.toasts { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); display: grid; gap: 10px; z-index: 60; }
+.toast {
+  background: var(--surface); color: var(--texte); border: 1px solid var(--bord); border-left: 4px solid var(--accent);
+  padding: 12px 18px; border-radius: var(--rayon-champ); box-shadow: var(--ombre-forte); min-width: 320px; max-width: 640px;
+  animation: monte .25s ease-out;
+}
+.toast.erreur { border-left-color: var(--manque); }
+.toast.succes { border-left-color: var(--ok); }
+@keyframes monte { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* Icône d'état (vide, erreur, invitation) : pastille douce, même trait que la navigation. */
+.grand-icone {
+  width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto 12px;
+  background: var(--accent-doux); color: var(--accent);
+}
+.grand-icone .icone { width: 26px; height: 26px; }
+.grand-icone.erreur { background: var(--manque-fond); color: var(--manque); }
+.bouton .icone + *, .bouton > .icone { flex: none; }

@@ -1,0 +1,61 @@
+/* Tableau (kanban) et cartes d'offres. */
+.tableau { display: grid; grid-template-columns: repeat(4, minmax(250px, 1fr)) 200px; gap: 16px; align-items: start; }
+.tableau.ecartees-ouvertes { grid-template-columns: repeat(5, minmax(230px, 1fr)); }
+.colonne {
+  background: color-mix(in srgb, var(--surface-2) 75%, transparent); border: 1px solid var(--bord);
+  border-radius: var(--rayon); padding: 12px; min-height: 220px; transition: background .2s, border-color .2s;
+}
+.colonne.survol { border-color: var(--accent); background: var(--accent-doux); }
+.colonne-tete { display: flex; align-items: center; justify-content: space-between; padding: 4px 6px 12px; }
+.colonne-tete h2 { font-size: 14.5px; font-weight: 700; display: flex; align-items: center; gap: 9px; }
+.colonne-tete h2::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--couleur, var(--texte-3)); }
+.colonne-tete .nombre { font-size: 12.5px; font-weight: 700; color: var(--texte-2); background: var(--surface); border: 1px solid var(--bord); border-radius: var(--rayon-pilule); padding: 1px 9px; }
+.colonne-aide { font-size: 12px; color: var(--texte-3); margin: -6px 6px 10px; }
+.colonne[data-colonne="a_lire"] { --couleur: var(--colonne-a-lire); }
+.colonne[data-colonne="gardees"] { --couleur: var(--colonne-gardees); }
+.colonne[data-colonne="brouillon_pret"] { --couleur: var(--colonne-brouillon); }
+.colonne[data-colonne="envoyee"] { --couleur: var(--colonne-envoyee); }
+.colonne[data-colonne="ecartees"] { --couleur: var(--colonne-ecartees); opacity: .92; }
+.colonne.repliee .carte { display: none; }
+.colonne.repliee .liste-vide { display: none; }
+.bascule-ecartees { width: 100%; justify-content: center; margin-top: 4px; }
+.cartes { display: grid; gap: 10px; }
+.liste-vide { text-align: center; color: var(--texte-3); font-size: 13px; padding: 26px 8px; border: 1.5px dashed var(--bord); border-radius: var(--rayon-champ); }
+
+.carte {
+  background: var(--surface); border: 1px solid var(--bord); border-radius: var(--rayon-bloc); padding: 13px 14px 12px;
+  box-shadow: var(--ombre-carte); cursor: pointer; position: relative;
+  transition: transform .15s, box-shadow .2s, border-color .2s; animation: apparait .35s ease-out both;
+}
+.carte:hover { transform: translateY(-2px); box-shadow: var(--ombre); border-color: color-mix(in srgb, var(--accent) 35%, var(--bord)); }
+.carte.glisse { opacity: .45; }
+.carte::before { content: ""; position: absolute; left: 0; top: 12px; bottom: 12px; width: 3px; border-radius: 0 3px 3px 0; background: var(--liseré, transparent); }
+.carte[data-verdict="gardee"] { --liseré: var(--ok); }
+.carte[data-verdict="ecartee"] { --liseré: var(--manque); }
+.carte[data-verdict="a_verifier"] { --liseré: var(--doute); }
+@keyframes apparait { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.carte h3 { font-size: 14.5px; font-weight: 700; line-height: 1.35; margin-bottom: 3px; }
+.carte .ou { font-size: 12.5px; color: var(--texte-2); margin: 0 0 9px; }
+.carte .besoin { font-size: 12.5px; color: var(--texte-2); margin: 0 0 9px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.carte .ligne-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.carte .raison { font-size: 12px; color: var(--texte-3); margin: 8px 0 0; }
+.carte .nouvelle { position: absolute; top: 12px; right: 12px; font-size: 10.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); background: var(--accent-doux); padding: 2px 7px; border-radius: var(--rayon-etiquette); }
+.carte .nouvelle + h3 { padding-right: 64px; }
+.verdict { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: var(--rayon-pilule); }
+.verdict.gardee { color: var(--ok); background: var(--ok-fond); }
+.verdict.ecartee { color: var(--manque); background: var(--manque-fond); }
+.verdict.a_verifier { color: var(--doute); background: var(--doute-fond); }
+.attente { font-size: 12px; color: var(--texte-3); font-style: italic; }
+
+/* Sous 1320 px, le kanban garde ses colonnes côte à côte et défile horizontalement, avec accroche. */
+@media (max-width: 1320px) {
+  .tableau, .tableau.ecartees-ouvertes {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(270px, 300px);
+    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    padding-bottom: 12px; scrollbar-width: thin;
+  }
+  .colonne { scroll-snap-align: start; }
+}
+@media (max-width: 640px) {
+  .tableau, .tableau.ecartees-ouvertes { grid-auto-columns: calc(100vw - 64px); }
+}

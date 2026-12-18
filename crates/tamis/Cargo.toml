@@ -1,0 +1,26 @@
+[package]
+name = "tamis"
+description = "Tamis : trouver, trier et préparer ses candidatures. Binaire : serveur web, serveur MCP stdio, collecte."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tamis-domaine.workspace = true
+tamis-services.workspace = true
+tamis-adaptateurs.workspace = true
+tamis-mcp.workspace = true
+tamis-http.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+axum.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true

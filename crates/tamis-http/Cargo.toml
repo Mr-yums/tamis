@@ -1,0 +1,25 @@
+[package]
+name = "tamis-http"
+description = "Interface web de Tamis : API JSON, fichiers du navigateur et point d'accès MCP en HTTP local."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tamis-domaine.workspace = true
+tamis-services.workspace = true
+tamis-mcp.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+axum.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tamis-adaptateurs.workspace = true
+tower = { version = "0.5", features = ["util"] }
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true

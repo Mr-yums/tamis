@@ -1,0 +1,6 @@
+/target
+/donnees
+*.sqlite
+*.sqlite-*
+/captures/*.tmp
+/exports/

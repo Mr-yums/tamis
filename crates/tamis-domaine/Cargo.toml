@@ -1,0 +1,20 @@
+[package]
+name = "tamis-domaine"
+description = "Domaine de Tamis : offres, profil, exigences, porte de vérification. Aucune entrée/sortie."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+regex.workspace = true
+unicode-normalization.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+url.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,37 @@
+# Tamis en un clic : `docker compose up -d`, puis http://127.0.0.1:8890
+# Rien à modifier ici : la clé Bright Data et le compte Gmail se saisissent dans l'écran Réglages de
+# l'interface (chiffrés dans le volume `tamis-donnees`, clé dans le volume `tamis-cle`). Sans clé, la démo tourne sur le snapshot fourni.
+# Les variables de secrets ci-dessous ne servent qu'en SECOURS aux développeurs (vides par défaut).
+services:
+  tamis:
+    # Si la construction échoue sur « Temporary failure resolving » (DNS du pont Docker filtré par un
+    # pare-feu), construire une fois avec : docker build --network host -t tamis:local .
+    build: .
+    image: tamis:local
+    ports:
+      - "127.0.0.1:${TAMIS_PORT:-8890}:8890"
+    volumes:
+      - tamis-donnees:/donnees
+      # Clé de chiffrement des secrets, dans un volume À PART : une copie des données seules ne suffit
+      # pas à lire tes clés.
+      - tamis-cle:/cle
+      # CV exportés pour ton IA (pièce jointe par référence de fichier) : dossier de la machine hôte,
+      # car ton IA tourne sur l'hôte et ne voit pas l'intérieur du conteneur. Créé au premier lancement
+      # et rendu inscriptible par le conteneur (docker/entree.sh) : rien à faire.
+      - ${TAMIS_EXPORTS_HOTE:-${PWD}/exports}:/exports
+    environment:
+      TAMIS_TARIF_POUR_MILLE_USD: ${TAMIS_TARIF_POUR_MILLE_USD:-1.5}
+      TAMIS_BRIGHTDATA_CLE: ${TAMIS_BRIGHTDATA_CLE:-}
+      TAMIS_GMAIL_ADRESSE: ${TAMIS_GMAIL_ADRESSE:-}
+      TAMIS_GMAIL_MOT_DE_PASSE: ${TAMIS_GMAIL_MOT_DE_PASSE:-}
+      TAMIS_BOITE: ${TAMIS_BOITE:-}
+      TAMIS_CV_INITIAL: ${TAMIS_CV_INITIAL:-/app/exemples/cv-ines-garnier.md}
+      TAMIS_COLLECTE_AU_DEMARRAGE: ${TAMIS_COLLECTE_AU_DEMARRAGE:-oui}
+      TAMIS_EXPORTS: /exports
+      # Chemin rendu à ton IA : le même dossier, vu depuis l'hôte.
+      TAMIS_EXPORTS_HOTE: ${TAMIS_EXPORTS_HOTE:-${PWD}/exports}
+    restart: unless-stopped
+
+volumes:
+  tamis-donnees:
+  tamis-cle:

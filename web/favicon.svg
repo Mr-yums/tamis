@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs><linearGradient id="tamis-g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="40" y2="40"><stop offset="0" stop-color="#6d5cf6"/><stop offset="1" stop-color="#14c9b4"/></linearGradient></defs>
+  <rect width="40" height="40" rx="11" fill="url(#tamis-g)"/>
+  <path d="M10.6 9h18.8c1.3 0 2 1.5 1.1 2.5L22.6 20.1V25h-5.2v-4.9L9.5 11.5c-.9-1-.2-2.5 1.1-2.5z" fill="#fff" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M12.9 12.2h14.2" stroke="url(#tamis-g)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M15.4 30.2l3.4 3.3 6.4-6.5" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

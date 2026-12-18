@@ -1,0 +1,62 @@
+/* Navigation entre les vues, bandeau d'invitation, dialogue de confirmation, en-têtes de page. */
+.navigation {
+  display: flex; gap: 4px; padding: 4px; border-radius: var(--rayon-pilule);
+  background: var(--surface); border: 1px solid var(--bord); box-shadow: var(--ombre);
+}
+.nav-lien {
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 15px; border-radius: var(--rayon-pilule);
+  color: var(--texte-2); font-weight: 650; font-size: 14px; position: relative; transition: background .2s, color .2s;
+}
+.nav-lien:hover { text-decoration: none; color: var(--texte); background: var(--surface-2); }
+.nav-lien[aria-current="page"] { color: var(--sur-accent); background: linear-gradient(135deg, var(--accent), var(--accent-fin)); box-shadow: var(--ombre-navigation); }
+.nav-lien .icone { flex: none; width: 16px; height: 16px; }
+.navigation { justify-self: center; min-width: 0; }
+.nav-point {
+  position: absolute; top: 8px; right: 9px; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--doute); box-shadow: 0 0 0 2px var(--surface); pointer-events: none;
+}
+.nav-lien[aria-current="page"] .nav-point { box-shadow: 0 0 0 2px var(--anneau-sur-accent); }
+.nav-libelle { white-space: nowrap; }
+.nav-lien:has(.nav-point:not([hidden])) { padding-right: 22px; }
+
+.page-tete { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin: 12px 0 22px; }
+.page-tete > div { flex: 1 1 360px; min-width: 0; }
+.page-tete > .bouton { flex: none; }
+.page-tete h2 { font-size: 28px; font-weight: 800; letter-spacing: -.02em; }
+.page-tete p { margin: 6px 0 0; color: var(--texte-2); max-width: 720px; }
+
+.bandeau-doux {
+  display: flex; align-items: center; gap: 16px; padding: 14px 18px; margin: 6px 0 18px;
+  border-radius: var(--rayon); border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--bord));
+  background: linear-gradient(120deg, var(--accent-doux), color-mix(in srgb, var(--accent-2) 10%, var(--surface)));
+}
+.bandeau-doux .bulle { flex: none; width: 40px; height: 40px; border-radius: var(--rayon-champ); display: grid; place-items: center; background: var(--surface); color: var(--accent); box-shadow: var(--ombre); }
+.bandeau-doux .texte { flex: 1; font-size: 14px; }
+.bandeau-doux .texte strong { display: block; font-size: 14.5px; }
+.bandeau-doux .texte span { color: var(--texte-2); }
+.bandeau-doux .fermer-bandeau { background: none; border: 0; color: var(--texte-3); cursor: pointer; font-size: 18px; }
+
+.confirmation {
+  border: 1px solid var(--bord); border-radius: var(--rayon-dialogue); padding: 0; width: min(520px, 92vw);
+  background: var(--surface); color: var(--texte); box-shadow: var(--ombre-forte);
+}
+.confirmation::backdrop { background: var(--voile-confirmation); backdrop-filter: blur(2px); }
+.confirmation .corps { padding: 24px 26px 8px; }
+.confirmation h3 { font-size: 19px; margin-bottom: 8px; }
+.confirmation p { color: var(--texte-2); margin: 0 0 12px; }
+.confirmation .alerte-gmail { color: var(--doute); background: var(--doute-fond); padding: 12px 14px; border-radius: var(--rayon-champ); font-size: 13.5px; }
+.confirmation .pied { display: flex; justify-content: flex-end; gap: 10px; padding: 14px 26px 22px; }
+.bouton.danger { background: var(--manque); color: var(--sur-accent); border-color: transparent; }
+
+.etat-vue { text-align: center; padding: 60px 20px; color: var(--texte-2); }
+
+.etat-vue h3 { color: var(--texte); font-size: 18px; margin-bottom: 6px; }
+.etat-vue p { margin: 0 auto 16px; max-width: 460px; }
+.squelette { border-radius: var(--rayon-champ); background: linear-gradient(90deg, var(--surface-2), var(--bord), var(--surface-2)); background-size: 200% 100%; animation: luit 1.2s infinite linear; }
+@keyframes luit { to { background-position: -200% 0; } }
+.pastille.eteinte::before { background: var(--texte-3); }
+
+@media (max-width: 860px) {
+  .nav-lien { padding: 8px 12px; }
+  .nav-libelle { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+}

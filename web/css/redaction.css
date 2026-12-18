@@ -1,0 +1,46 @@
+/* Rédaction (onglet Brouillon) : message seul, vérifications de la porte, voies vers Gmail, messages types. */
+.brouillon-pieces.seul { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
+.brouillon-piece-tete .boutons { margin: 0; gap: 8px; }
+
+.verifications { margin: 6px 0 4px; font-size: 13px; color: var(--texte-2); }
+.verifications summary { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--ok); font-weight: 600; }
+.verifications summary .icone { width: 16px; height: 16px; }
+.verifications ul { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.verifications li { display: grid; grid-template-columns: 16px 1fr; gap: 8px; overflow-wrap: anywhere; }
+.verifications li .icone { width: 14px; height: 14px; color: var(--ok); margin-top: 3px; }
+
+.gmail-voies { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--bord); display: grid; gap: 14px; }
+.gmail-voies h3 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 15px; }
+.gmail-voies h3 .icone { width: 18px; height: 18px; color: var(--accent); }
+.gmail-voies .voie { background: var(--surface-2); border: 1px solid var(--bord); border-radius: var(--rayon-petit); padding: 12px 14px; display: grid; gap: 8px; min-width: 0; }
+.gmail-voies .voie-tete { display: flex; align-items: center; gap: 8px; margin: 0; }
+.gmail-voies .aide { margin: 0; font-size: 13px; color: var(--texte-2); }
+.gmail-voies .boutons { margin: 0; }
+.gmail-voies .avancee summary { cursor: pointer; font-size: 13px; color: var(--texte-2); min-height: 44px; display: flex; align-items: center; }
+.gmail-voies .avancee[open] { gap: 10px; }
+.gmail-voies .avancee .bouton { justify-self: start; }
+
+.choix-modele { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; margin-top: 10px; }
+.choix-modele select, .barre-modele select, .message-type select {
+  font: inherit; font-size: 14px; color: var(--texte); background: var(--surface); min-height: 44px; max-width: 100%;
+  border: 1px solid var(--bord); border-radius: var(--rayon-petit); padding: 8px 12px;
+}
+.barre-modele { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 0 0 14px; }
+.barre-modele label { font-size: 13px; font-weight: 600; color: var(--texte-2); }
+
+dialog.messages-types { width: min(720px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); overflow: auto; }
+.messages-types .mt-tete { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.messages-types code { font: 12px var(--police-code); background: var(--surface-2); border: 1px solid var(--bord); border-radius: var(--rayon-etiquette); padding: 1px 5px; }
+.message-type { border: 1px solid var(--bord); border-radius: var(--rayon-petit); padding: 12px 14px; margin: 0 0 14px; display: grid; gap: 8px; min-width: 0; }
+.message-type textarea { width: 100%; resize: vertical; font: inherit; }
+.messages-types .corps > .bouton { margin-bottom: 20px; }
+
+/* Réglages › Gmail : l'IMAP est une option avancée, repliée. */
+.gmail-avance { border-top: 1px solid var(--bord); margin-top: 6px; padding-top: 6px; }
+.gmail-avance > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; font-size: 13.5px; color: var(--texte-2); }
+
+@media (max-width: 700px) {
+  .barre-modele select { flex: 1 1 100%; }
+  .choix-modele { flex-direction: column; align-items: stretch; }
+  .choix-modele .ligne-champ { flex-direction: column; align-items: stretch; }
+}
